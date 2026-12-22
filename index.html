@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUZE · Bolsos para mujeres con luz propia</title>
+<meta name="description" content="Bolsos de mujer elegantes, en Cali. Entrega el mismo día y envíos a toda Colombia. Escríbenos por WhatsApp.">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23141210'/%3E%3Cpath fill='%23B08D57' d='M50 10 C52.2 43 54.5 45.3 87 47.5 C54.5 49.7 52.2 52 50 85 C47.8 52 45.5 49.7 13 47.5 C45.5 45.3 47.8 43 50 10 Z'/%3E%3C/svg%3E">
+
+<!-- ============================================================
+     AL PUBLICAR: cambiar UNA sola cosa en todo el archivo.
+     Reemplazar   https://duvanabedoya.github.io/luze   por la direccion real
+     del sitio, SIN barra al final. Aparece 4 veces aqui abajo.
+     En LEEME-PUBLICAR.md esta el comando que lo hace de una.
+     Mientras diga duvanabedoya.github.io/luze, el link compartido por WhatsApp
+     e Instagram sale sin foto y sin titulo.
+     ============================================================ -->
+<link rel="canonical" href="https://duvanabedoya.github.io/luze/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LUZE">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="LUZE · Bolsos para mujeres con luz propia">
+<meta property="og:description" content="Bolsos de mujer elegantes, en Cali. Entrega el mismo día y envíos a toda Colombia. Escríbenos por WhatsApp.">
+<meta property="og:url" content="https://duvanabedoya.github.io/luze/">
+<meta property="og:image" content="https://duvanabedoya.github.io/luze/assets/hero-ending.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1130">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Bolso blanco acolchado con herrajes y cadena dorada, sobre una mesa de madera.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LUZE · Bolsos para mujeres con luz propia">
+<meta name="twitter:description" content="Bolsos de mujer elegantes, en Cali. Entrega el mismo día y envíos a toda Colombia.">
+<meta name="twitter:image" content="https://duvanabedoya.github.io/luze/assets/hero-ending.jpg">
+<meta name="twitter:image:alt" content="Bolso blanco acolchado con herrajes y cadena dorada, sobre una mesa de madera.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   LUZE · de noche
+   Misma paleta del manual de marca, con la proporcion invertida:
+   tinta manda, crema habla, oro acentua. Sobre tinta el oro de
+   marca da 5,61:1 y por fin sirve para texto.
+   ============================================================ */
+:root{
+  --canvas:#141210;          /* tinta profundizada, nunca negro puro */
+  --canvas-2:#1C1A18;        /* la tinta del manual, para alternar */
+  --panel:#221F1C;           /* tarjetas y superficies elevadas */
+  --panel-alto:#2A2622;
+  --claro:#F3EDE4;           /* bloque claro de respiro */
+  --claro-2:#EAE1D4;
+
+  --crema:#F6F1E9;
+  --texto:#F6F1E9;           /* 15,4:1 sobre canvas */
+  --texto-2:rgba(246,241,233,.70);  /* 8,3:1 sobre canvas */
+  --texto-3:rgba(246,241,233,.56);  /* 5,2:1 sobre el pie; a .45 daba 4,15 y no pasaba */
+
+  --oro:#B08D57;             /* 5,61:1 sobre tinta: aqui SI es texto */
+  --oro-claro:#D4BC94;
+  --oro-oscuro:#7D5F30;      /* solo para cuando el fondo es claro */
+  --vino:#8A3A49;            /* acento de temporada, aclarado para contraste */
+
+  --linea:rgba(246,241,233,.14);
+  --linea-clara:rgba(28,26,24,.13);  /* la misma hebra, pero sobre los bloques crema */
+  --linea-oro:rgba(176,141,87,.34);
+
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Montserrat","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"DM Mono","SFMono-Regular",Consolas,monospace;
+
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-soft:cubic-bezier(.4,0,.2,1);
+
+  /* velo OSCURO: el video es claro, el texto es crema */
+  --velo:16,14,12;
+  --sombra:0 1px 2px rgba(8,6,5,.9), 0 4px 18px rgba(8,6,5,.7), 0 12px 48px rgba(8,6,5,.6);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:hidden;overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--canvas);color:var(--texto);
+  font-family:var(--body);font-size:16px;line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--oro);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--oro-claro)}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px;border-radius:2px}
+
+/* ---------- la pagina es un lugar: capa de ambiente fija ---------- */
+.ambiente{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(52% 38% at 16% 8%, rgba(176,141,87,.16), transparent 72%),
+    radial-gradient(46% 34% at 88% 74%, rgba(138,58,73,.10), transparent 74%);
+  animation:deriva 110s var(--ease-soft) -40s infinite alternate;
+}
+@keyframes deriva{
+  from{transform:translate3d(-1.4%,-1%,0) scale(1.05)}
+  to{transform:translate3d(1.6%,1.4%,0) scale(1.13)}
+}
+
+.saltar{position:absolute;left:-9999px;top:0;z-index:100;
+  background:var(--crema);color:var(--canvas);padding:.75rem 1.25rem;font-size:.9rem}
+.saltar:focus{left:.5rem;top:.5rem}
+
+/* ============================ NAV ============================ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.95rem clamp(1rem,4vw,3rem);
+  /* El degradado debe seguir oscuro hasta que TERMINE el contenido del menu.
+     Con la caida antigua, sobre la seccion crema el logo bajaba a 1,65:1. */
+  background:linear-gradient(to bottom,
+    rgba(20,18,16,.96) 0%, rgba(20,18,16,.9) 62%, rgba(20,18,16,0) 100%);
+  backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);
+}
+.nav__logo{display:block;width:clamp(80px,8vw,108px);height:auto}
+.nav__logo path{fill:var(--crema)}
+.nav__links{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.9rem);
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.nav__links a{color:var(--texto-2);text-decoration:none;transition:color .3s var(--ease)}
+.nav__links a:hover{color:var(--oro)}
+.nav__cta{color:var(--oro) !important}
+@media (max-width:640px){ .nav__links .ocultable{display:none} }
+
+/* ============================ BOTONES ============================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  font-family:var(--body);font-size:.84rem;font-weight:600;
+  letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
+  padding:1rem 1.9rem;border:0;border-radius:2px;cursor:pointer;
+  background:var(--oro);color:#14110D;
+  transition:background .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease);
+  text-shadow:none;
+}
+.btn:hover{background:var(--oro-claro);color:#14110D;transform:translateY(-2px);
+  box-shadow:0 12px 34px rgba(176,141,87,.3)}
+.btn--linea{background:transparent;color:var(--oro);box-shadow:inset 0 0 0 1px var(--linea-oro)}
+.btn--linea:hover{background:var(--oro);color:#14110D;box-shadow:none}
+.btn--claro{background:var(--canvas-2);color:var(--crema)}
+.btn--claro:hover{background:#000;color:var(--crema)}
+@media (pointer:coarse){ .btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center} }
+.btn__wa{width:1.1em;height:1.1em;flex:0 0 auto;fill:currentColor}
+
+/* ============================ EL RASTRO DE LUZ (firma) ============================ */
+.rastro{display:block;width:min(300px,58vw);height:16px;overflow:visible;margin:1rem 0 0}
+.rastro__linea{stroke:var(--oro);stroke-width:1;fill:none;opacity:.75;
+  stroke-dasharray:280;stroke-dashoffset:calc(280 - 280 * var(--dibujo,0))}
+.rastro__chispa{fill:var(--oro);
+  transform:translate(calc(var(--dibujo,0) * 280px),8px) scale(calc(.17 + .07 * var(--dibujo,0)));
+  transform-origin:0 0;opacity:var(--dibujo,0);
+  filter:drop-shadow(0 0 6px rgba(176,141,87,.6))}
+.claro .rastro__linea,.claro .rastro__chispa{stroke:var(--oro-oscuro);fill:var(--oro-oscuro)}
+
+/* ============================ HERO ============================ */
+/* 350vh: dos frases a ~110vh de meseta cada una. Corto a proposito:
+   los bolsos deben aparecer rapido. */
+.hero{position:relative;height:350vh;z-index:1}
+.escena{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--canvas)}
+.escena__poster{position:absolute;inset:0;background-size:cover;background-position:center;
+  background-color:var(--canvas)}
+.escena__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  opacity:0;transition:opacity .8s var(--ease);will-change:transform;transform:translateZ(0)}
+.escena.listo .escena__video{opacity:1}
+.escena.fallo .escena__video{display:none}
+
+/* vineta: el video claro se funde con la pagina oscura en vez de ser un hueco */
+.escena__vineta{position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120% 88% at 50% 46%, rgba(20,18,16,0) 44%, rgba(20,18,16,.58) 78%, rgba(20,18,16,.94) 100%),
+    linear-gradient(to bottom, rgba(20,18,16,.5) 0%, rgba(20,18,16,0) 22%);
+}
+
+/* La firma de la esquina. Ahi el video es claro, asi que el texto chico va
+   sobre una pastilla oscura con desenfoque: es el patron para texto pequeño
+   sobre imagen, y garantiza que se lea sobre cualquier fotograma. */
+.firma{
+  position:absolute;z-index:2;
+  right:clamp(1.25rem,4vw,3rem);bottom:clamp(1.4rem,4vh,2.6rem);
+  display:flex;align-items:center;gap:.62rem;
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--crema);
+  background:rgba(10,9,8,.76);border:1px solid var(--linea-oro);border-radius:999px;
+  padding:.56rem 1.05rem .56rem .85rem;
+  backdrop-filter:blur(11px);-webkit-backdrop-filter:blur(11px);
+  pointer-events:none;
+}
+.firma__destello{
+  width:15px;height:15px;flex:0 0 auto;fill:var(--oro);
+  filter:drop-shadow(0 0 5px rgba(176,141,87,.65));
+  animation:latir 6.5s var(--ease-soft) -2.2s infinite;
+}
+@keyframes latir{
+  0%,100%{opacity:.7;transform:scale(1)}
+  50%{opacity:1;transform:scale(1.14)}
+}
+@media (max-height:560px){ .firma{display:none} }
+@media (max-width:900px){ .firma{font-size:.64rem;letter-spacing:.13em} }
+
+.bandas{position:absolute;inset:0;pointer-events:none}
+.banda{
+  position:absolute;top:50%;left:clamp(1.25rem,7vw,7rem);transform:translateY(-50%);
+  /* Ancho en pixeles, nunca en ch: un ch se mide con la fuente del cuerpo y
+     no con la del titular. 720px es lo que necesita "SER INOLVIDABLE." para
+     caber en un renglon a tamaño completo. */
+  width:min(720px,54vw);opacity:0;
+}
+/* El velo entra desde el borde izquierdo de la pantalla y se apaga hacia la
+   derecha. Una elipse flotante se ve como una mancha; un degradado desde el
+   borde no tiene forma, asi que no se puede ver. Cubre todo el alto para no
+   dejar bordes arriba ni abajo, y la escena lo recorta. */
+.banda::before{
+  content:"";position:absolute;pointer-events:none;z-index:-1;
+  left:calc(-1 * clamp(1.25rem,7vw,7rem));
+  width:calc(100% + clamp(1.25rem,7vw,7rem) + 28vw);
+  top:50%;height:200vh;transform:translateY(-50%);
+  opacity:calc(.4 + .6 * var(--k,1));
+  background:linear-gradient(to right,
+    rgba(var(--velo),.92) 0%,
+    rgba(var(--velo),.90) 44%,
+    rgba(var(--velo),.70) 66%,
+    rgba(var(--velo),.34) 84%,
+    rgba(var(--velo),0) 100%);
+}
+.banda__rotulo{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--oro);margin:0 0 1.15rem;text-shadow:var(--sombra);
+}
+.banda h1,.banda h2,.banda p{text-shadow:var(--sombra)}
+.banda h1,.banda h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5.6vw,4.6rem);line-height:1.03;
+  letter-spacing:.012em;text-transform:uppercase;
+  margin:0;color:var(--crema);
+}
+.banda p{font-size:clamp(.95rem,1.4vw,1.1rem);color:var(--texto-2);
+  margin:1.3rem 0 0;max-width:36ch}
+.banda .btn{margin-top:1.9rem}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.w{display:inline-block;white-space:pre}
+
+/* (f) caida suave */
+.e-caida .w{
+  --kc:clamp(0,(var(--k,0) - var(--th,0)) * 2.8,1);
+  opacity:var(--kc);transform:translateY(calc((1 - var(--kc)) * -30px));
+}
+/* (e) subida en tres tiempos */
+.e-subida .w{
+  --kc:clamp(0,(var(--k,0) - var(--th,0)) * 2.6,1);
+  opacity:var(--kc);transform:translateY(calc((1 - var(--kc)) * 32px));
+}
+.e-subida .t2{--ks:clamp(0,(var(--k,0) - .56) * 3.6,1);opacity:var(--ks);
+  transform:translateY(calc((1 - var(--ks)) * 18px))}
+.e-subida .t3{--kb:clamp(0,(var(--k,0) - .72) * 4.4,1);opacity:var(--kb);
+  transform:translateY(calc((1 - var(--kb)) * 16px))}
+
+/* ---- hero fijo, celulares y movimiento reducido ---- */
+.hero-fijo{display:none;position:relative;min-height:100svh;overflow:hidden;z-index:1}
+.hero-fijo__img{position:absolute;inset:0;background-size:cover;background-position:49% 30%;
+  background-color:var(--canvas)}
+.hero-fijo__velo{position:absolute;inset:0;
+  background:linear-gradient(to bottom,
+    rgba(20,18,16,.42) 0%, rgba(20,18,16,.18) 34%,
+    rgba(20,18,16,.72) 56%, rgba(20,18,16,.95) 72%, rgba(20,18,16,.99) 100%)}
+.hero-fijo__caja{position:relative;min-height:100svh;display:flex;flex-direction:column;
+  justify-content:flex-end;padding:7rem clamp(1.25rem,6vw,3rem) clamp(2.6rem,9vw,4rem)}
+.hero-fijo h1{font-family:var(--display);font-weight:400;margin:.5rem 0 0;
+  font-size:clamp(1.95rem,8.4vw,3.2rem);line-height:1.06;color:var(--crema);
+  text-transform:uppercase;letter-spacing:.012em}
+.hero-fijo p{color:var(--texto-2);margin:1.1rem 0 0;max-width:32ch}
+.hero-fijo .btn{margin-top:1.9rem;align-self:flex-start}
+
+/* ============================ SECCIONES ============================ */
+main{position:relative;z-index:1}
+.sec{padding:clamp(4rem,9.5vw,7.5rem) clamp(1.25rem,6vw,3rem);position:relative}
+.caja{max-width:1200px;margin:0 auto}
+.sec--2{background:var(--canvas-2)}
+.sec--claro{background:var(--claro);color:var(--canvas)}
+.sec--claro .sec__rotulo{color:var(--oro-oscuro)}
+.sec--claro .lead{color:#5F564C}
+.sec--claro a{color:var(--oro-oscuro)}
+.sec--claro a:hover{color:#4A3618}
+
+.sec__rotulo{font-family:var(--mono);font-size:.72rem;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--oro);margin:0 0 .8rem}
+.sec__titulo{font-family:var(--display);font-weight:400;margin:0;
+  font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.08;letter-spacing:.005em}
+.lead{color:var(--texto-2);max-width:56ch;margin:1.5rem 0 0;font-size:1.02rem}
+
+.rev{opacity:0;transform:translateY(28px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.rev.in{opacity:1;transform:none}
+
+/* ---------- coleccion: entra casi de una, es lo que se vende ---------- */
+.rejilla{display:grid;gap:clamp(.9rem,2.2vw,1.7rem);margin-top:clamp(2.2rem,4.5vw,3.4rem);
+  grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr))}
+.tarjeta{position:relative;background:var(--panel);overflow:hidden;display:block;
+  text-decoration:none;color:inherit;
+  /* la tarjeta es un boton: hay que apagarle los estilos que trae de fabrica */
+  width:100%;padding:0;border:0;margin:0;font:inherit;text-align:left;cursor:pointer;
+  -webkit-appearance:none;appearance:none;
+  opacity:0;transform:translateY(32px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease),box-shadow .45s var(--ease)}
+.rejilla.in .tarjeta{opacity:1;transform:none}
+.rejilla.in .tarjeta:nth-child(1){transition-delay:0s}
+.rejilla.in .tarjeta:nth-child(2){transition-delay:.06s}
+.rejilla.in .tarjeta:nth-child(3){transition-delay:.12s}
+.rejilla.in .tarjeta:nth-child(4){transition-delay:.18s}
+.rejilla.in .tarjeta:nth-child(5){transition-delay:.24s}
+.rejilla.in .tarjeta:nth-child(6){transition-delay:.30s}
+.rejilla.in .tarjeta:nth-child(7){transition-delay:.36s}
+.rejilla.in .tarjeta:nth-child(8){transition-delay:.42s}
+/* retirar el escalonado: debe ganarle en especificidad a las reglas nth-child */
+.rejilla.hecho .tarjeta:nth-child(n){transition-delay:0s !important}
+.tarjeta:hover{box-shadow:0 20px 52px rgba(0,0,0,.55)}
+.tarjeta__foto{display:block;position:relative;overflow:hidden;aspect-ratio:3/4;
+  background:var(--panel-alto)}
+.tarjeta__foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.tarjeta:hover .tarjeta__foto img{transform:scale(1.05)}
+.tarjeta__brillo{position:absolute;inset:-30%;pointer-events:none;opacity:0;
+  background:linear-gradient(102deg,transparent 38%,rgba(255,248,232,.42) 50%,transparent 62%)}
+.rejilla.in .tarjeta .tarjeta__brillo{animation:brillo 1.5s var(--ease-soft) both}
+.rejilla.in .tarjeta:nth-child(2) .tarjeta__brillo{animation-delay:.06s}
+.rejilla.in .tarjeta:nth-child(3) .tarjeta__brillo{animation-delay:.12s}
+.rejilla.in .tarjeta:nth-child(4) .tarjeta__brillo{animation-delay:.18s}
+@keyframes brillo{
+  0%{opacity:0;transform:translateX(-42%)}
+  22%{opacity:1}
+  100%{opacity:0;transform:translateX(42%)}
+}
+.tarjeta__pie{padding:1rem 1.1rem 1.2rem;display:grid;gap:.18rem;
+  border-top:1px solid var(--linea);text-align:left}
+.tarjeta__ref{font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;color:var(--oro)}
+.tarjeta__nombre{font-family:var(--display);font-size:1.24rem;font-weight:400;margin:0;
+  letter-spacing:.05em;line-height:1.15}
+.tarjeta__tipo{font-size:.78rem;color:var(--texto-2);letter-spacing:.02em}
+.tarjeta__precio{font-family:var(--display);font-size:1.02rem;color:var(--crema);
+  margin-top:.35rem;letter-spacing:.02em}
+.tarjeta__ver{
+  position:absolute;left:0;right:0;bottom:0;
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+  color:#14110D;background:var(--oro);padding:.62rem;text-align:center;
+  transform:translateY(100%);transition:transform .4s var(--ease);
+}
+.tarjeta:hover .tarjeta__ver,.tarjeta:focus-visible .tarjeta__ver{transform:translateY(0)}
+
+/* ---------- el mosaico: cuatro que mandan ----------
+   Con todas del mismo tamano ninguna manda y a los seis o siete bolsos el
+   ojo deja de mirar. Cada cinco, una ocupa el doble de ancho y de alto, con
+   la foto a sangre y el texto encima.
+
+   Por que 4 columnas fijas y no auto-fill: con bloques de cinco (una grande
+   mas cuatro chicas) la reja cierra EXACTA en 8 filas. Con auto-fill el
+   numero de columnas cambia solo y aparecen huecos como el que tenia la
+   seccion de confianza. Por debajo de 1080 la reja sigue pareja: preferible
+   pareja que rota.
+
+   Solo aplica en "Todos": al filtrar quedan 3, 4 o 5 bolsos y los bloques ya
+   no cierran. Ademas, filtrando se compara, y para comparar conviene que
+   todas midan igual. */
+@media (min-width:1080px){
+  .rejilla--mosaico{grid-template-columns:repeat(4,1fr);grid-auto-flow:dense}
+  .rejilla--mosaico .tarjeta--grande{
+    grid-column:span 2;grid-row:span 2;
+    display:flex;flex-direction:column}
+  .rejilla--mosaico .tarjeta--grande .tarjeta__foto{
+    flex:1 1 auto;aspect-ratio:auto;height:auto}
+  /* el velo es lo que hace legible el texto sobre la foto */
+  .rejilla--mosaico .tarjeta--grande .tarjeta__foto::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,rgba(11,9,8,.90) 2%,rgba(11,9,8,.34) 32%,transparent 60%)}
+  .rejilla--mosaico .tarjeta--grande .tarjeta__pie{
+    position:absolute;left:0;right:0;bottom:0;z-index:2;
+    border-top:0;padding:1.5rem 1.6rem 1.6rem;gap:.2rem}
+  .rejilla--mosaico .tarjeta--grande .tarjeta__nombre{
+    font-size:2rem;text-shadow:var(--sombra)}
+  .rejilla--mosaico .tarjeta--grande .tarjeta__tipo{color:rgba(246,241,233,.82)}
+  .rejilla--mosaico .tarjeta--grande .tarjeta__precio{font-size:1.24rem;margin-top:.45rem}
+  /* la cinta de "ver la ficha" chocaria contra el pie sobrepuesto */
+  .rejilla--mosaico .tarjeta--grande .tarjeta__ver{display:none}
+}
+
+/* ---------- filtros: organizan el catalogo sin esconder nada ---------- */
+.filtros{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.8rem,3.5vw,2.6rem)}
+.chip{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--texto-2);background:transparent;cursor:pointer;
+  border:1px solid var(--linea);border-radius:999px;padding:.6rem 1.1rem;
+  display:inline-flex;align-items:center;gap:.5rem;
+  transition:color .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease);
+}
+.chip:hover{color:var(--crema);border-color:var(--linea-oro)}
+.chip[aria-pressed="true"]{color:#14110D;background:var(--oro);border-color:var(--oro)}
+.chip b{font-weight:400;opacity:.6}
+@media (pointer:coarse){ .chip{min-height:44px} }
+
+/* ---------- pasarela: las piezas de la temporada ----------
+   El hero es cine y la grilla es catalogo. Entre los dos faltaba un respiro
+   con la misma respiracion del hero: se baja y las fotos corren de lado.
+   En pantalla tactil NO se secuestra el scroll; se desliza con el dedo, que
+   es lo que la mano ya espera hacer ahi. La altura de la seccion la calcula
+   el JS segun lo que sobre de ancho, para que no quede scroll muerto al final. */
+.pasarela{position:relative;background:var(--canvas-2);z-index:1;height:300vh}
+.pasarela__fijo{position:sticky;top:0;height:100svh;overflow:hidden;
+  display:flex;align-items:center}
+.pasarela__via{flex:0 0 auto;display:flex;align-items:center;
+  gap:clamp(1rem,2.4vw,2.2rem);padding-inline:clamp(1.25rem,6vw,3rem);
+  will-change:transform}
+.pasarela__piezas{display:flex;align-items:center;gap:clamp(1rem,2.4vw,2.2rem)}
+
+.pasarela__intro{flex:0 0 auto;width:min(29rem,74vw)}
+.pasarela__intro h2{font-family:var(--display);font-weight:400;margin:0;
+  font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.08;letter-spacing:.005em}
+.pasarela__intro p{color:var(--texto-2);margin:1.2rem 0 0;max-width:33ch}
+.pasarela__pista{display:flex;align-items:center;gap:.75rem;margin:1.9rem 0 0;
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--texto-3)}
+.pasarela__pista svg{width:38px;height:8px;flex:0 0 auto}
+.pasarela__pista path{fill:none;stroke:var(--oro);stroke-width:1.2}
+.pasarela__pista .punta{animation:empuja 2.6s var(--ease-soft) infinite}
+@keyframes empuja{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+
+.pieza{flex:0 0 auto;width:clamp(232px,25vw,376px);position:relative;
+  background:transparent;border:0;padding:0;margin:0;font:inherit;color:inherit;
+  text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;
+  transition:transform .5s var(--ease)}
+.pieza:hover{transform:translateY(-6px)}
+.pieza__foto{display:block;position:relative;overflow:hidden;aspect-ratio:3/4;
+  background:var(--panel-alto)}
+.pieza__foto img{width:100%;height:100%;object-fit:cover;
+  transition:transform 1.3s var(--ease)}
+.pieza:hover .pieza__foto img,.pieza:focus-visible .pieza__foto img{transform:scale(1.07)}
+.pieza__velo{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(11,9,8,.88) 2%,rgba(11,9,8,.34) 36%,transparent 64%)}
+.pieza__pie{position:absolute;left:0;right:0;bottom:0;padding:1.15rem 1.25rem 1.3rem;
+  display:grid;gap:.14rem}
+.pieza__ref{font-family:var(--mono);font-size:.6rem;letter-spacing:.2em;color:var(--oro-claro)}
+.pieza__nombre{font-family:var(--display);font-weight:400;margin:0;
+  font-size:clamp(1.3rem,2.1vw,1.7rem);letter-spacing:.05em;line-height:1.12;
+  text-shadow:var(--sombra)}
+.pieza__tipo{font-size:.75rem;color:rgba(246,241,233,.80)}
+.pieza__precio{font-family:var(--display);font-size:1.06rem;color:var(--crema);
+  margin-top:.32rem}
+
+/* Las mismas cinco compuertas del hero, mas el ancho: en tactil y en
+   movimiento reducido la pasarela deja de secuestrar el scroll y pasa a ser
+   un carrusel que se desliza con el dedo. El JS repite esta lista igual. */
+.solo-tactil{display:none}
+@media (max-width:860px),(pointer:coarse),(prefers-reduced-motion:reduce){
+  .solo-fijo{display:none}
+  .solo-tactil{display:inline}
+  .pasarela{height:auto !important;padding:clamp(3.5rem,8vw,6rem) 0}
+  .pasarela__fijo{position:static;height:auto;display:block;overflow:visible}
+  .pasarela__via{display:block;transform:none !important;padding-inline:0;
+    will-change:auto}
+  .pasarela__intro{width:auto;padding-inline:clamp(1.25rem,6vw,3rem)}
+  .pasarela__piezas{
+    overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+    padding:clamp(1.8rem,4vw,2.6rem) clamp(1.25rem,6vw,3rem) .5rem;
+    scroll-padding-inline:clamp(1.25rem,6vw,3rem)}
+  .pasarela__piezas::-webkit-scrollbar{display:none}
+  .pieza{width:min(72vw,286px);scroll-snap-align:start}
+  .pieza:hover{transform:none}
+}
+
+/* ---------- ficha de cada bolso ---------- */
+.ficha[hidden]{display:none !important}
+.ficha{position:fixed;inset:0;z-index:60;display:flex;align-items:center;
+  justify-content:center;padding:clamp(1rem,4vw,2.5rem)}
+.ficha__fondo{position:absolute;inset:0;background:rgba(6,5,5,.82);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:0;cursor:pointer}
+.ficha__caja{
+  position:relative;display:grid;grid-template-columns:1fr;gap:0;
+  width:min(940px,100%);max-height:calc(100svh - 2rem);overflow:auto;
+  background:var(--panel);box-shadow:0 40px 100px rgba(0,0,0,.7);
+  animation:fichaEntra .45s var(--ease) both;
+}
+@media (min-width:760px){ .ficha__caja{grid-template-columns:.92fr 1.08fr} }
+@keyframes fichaEntra{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ficha__foto{background:var(--panel-alto);aspect-ratio:3/4;overflow:hidden}
+@media (min-width:760px){ .ficha__foto{aspect-ratio:auto;height:100%} }
+.ficha__foto img{width:100%;height:100%;object-fit:cover}
+.ficha__texto{padding:clamp(1.6rem,3.5vw,2.8rem);display:flex;flex-direction:column;
+  justify-content:center;gap:.1rem}
+.ficha__ref{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;color:var(--oro);margin:0}
+.ficha__nombre{font-family:var(--display);font-weight:400;margin:.5rem 0 .1rem;
+  font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:.03em;line-height:1.1}
+.ficha__tipo{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--texto-2);margin:0 0 1.3rem}
+.ficha__desc{color:var(--texto-2);margin:0;font-size:1rem;line-height:1.7;max-width:44ch}
+.ficha__precio{font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);
+  color:var(--crema);margin:1.5rem 0 .2rem}
+.ficha__unidades{font-size:.85rem;color:var(--texto-2);margin:0 0 1.6rem}
+.ficha__x{
+  position:absolute;top:.7rem;right:.7rem;z-index:2;width:42px;height:42px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(10,9,8,.72);border:1px solid var(--linea);border-radius:999px;
+  color:var(--crema);font-size:1.15rem;line-height:1;cursor:pointer;
+  transition:background .3s var(--ease),border-color .3s var(--ease);
+}
+.ficha__x:hover{background:var(--oro);color:#14110D;border-color:var(--oro)}
+body.ficha-abierta{overflow:hidden}
+
+/* ---------- la ficha en celular ----------
+   En una pantalla de 812 el boton de pedir terminaba en 794: cabia por 18px.
+   En un iPhone SE, o con la barra del navegador encima, quedaba debajo del
+   pliegue y habia que hacer scroll DENTRO de la ficha para poder pedir.
+   Aqui la foto cede altura y el boton se ancla al pie, siempre a la vista. */
+@media (max-width:759px){
+  /* De grid a bloque, y esto NO es cosmetico. Como .ficha__caja tiene
+     max-height, el grid le reparte a las filas solo lo que cabe: la fila de
+     la foto quedaba en 119px mientras la foto media 293, y la imagen se
+     pintaba encima del nombre, la descripcion y el precio. En flujo normal
+     cada uno ocupa lo suyo y la ficha scrollea, que es lo que se esperaba. */
+  .ficha__caja{display:block}
+  /* el width:100% es obligatorio: como bloque, el aspect-ratio le sacaba
+     el ancho a la altura topada y la foto salia de 235 en vez de 343 */
+  .ficha__foto{width:100%;aspect-ratio:4/5;max-height:44svh}
+  .ficha__texto{padding-bottom:0}
+  .ficha__cta{
+    position:sticky;bottom:0;z-index:3;
+    /* se sale del padding del texto para que el velo llegue a los bordes */
+    margin:1.1rem clamp(-2.8rem,-3.5vw,-1.6rem) 0;
+    padding:.2rem clamp(1.6rem,3.5vw,2.8rem)
+            calc(clamp(1rem,3.5vw,1.5rem) + env(safe-area-inset-bottom, 0px));
+    background:linear-gradient(to top, var(--panel) 68%, rgba(34,31,28,0));
+  }
+  .ficha__cta .btn{width:100%}
+}
+/* en pantalla grande no hay pliegue que valga: el boton va donde siempre */
+@media (min-width:760px){ .ficha__cta{margin-top:.2rem} }
+
+.nota{margin:2.4rem 0 0;padding:1.35rem 1.6rem;background:var(--panel);
+  border-left:2px solid var(--oro);font-size:1rem;max-width:62ch;color:var(--texto-2)}
+.nota strong{font-weight:600;color:var(--crema)}
+
+/* ---------- confianza: bloque claro, de respiro y de franqueza ---------- */
+/* Con auto-fit entraban tres arriba y la cuarta quedaba sola abajo, con
+   588px de vacio al lado, justo en la seccion que tiene que convencer.
+   Cuatro razones piden dos y dos: la reja cierra y ninguna sobra.
+   Las hebras entre celdas le dan el orden que el texto suelto no tenia. */
+.confia{display:grid;gap:0;margin-top:clamp(2.6rem,5vw,3.8rem);
+  grid-template-columns:1fr 1fr;
+  border-top:1px solid var(--linea-clara);
+  border-left:1px solid var(--linea-clara)}
+.confia__it{position:relative;
+  padding:clamp(1.7rem,3.2vw,2.5rem);
+  border-right:1px solid var(--linea-clara);
+  border-bottom:1px solid var(--linea-clara);
+  opacity:0;transform:translateY(24px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.confia.in .confia__it{opacity:1;transform:none}
+.confia.in .confia__it:nth-child(2){transition-delay:.1s}
+.confia.in .confia__it:nth-child(3){transition-delay:.2s}
+.confia.in .confia__it:nth-child(4){transition-delay:.3s}
+.confia.hecho .confia__it:nth-child(n){transition-delay:0s !important}
+/* el icono reemplaza la rayita que habia antes: dice lo mismo y ademas dibuja */
+.confia__icono{display:block;width:27px;height:27px;margin:0 0 1.15rem}
+.confia__icono *{fill:none;stroke:var(--oro-oscuro);stroke-width:1.3;
+  stroke-linecap:round;stroke-linejoin:round}
+.confia__it h3{font-family:var(--display);font-weight:400;
+  font-size:clamp(1.28rem,2.1vw,1.5rem);line-height:1.2;margin:0 0 .6rem}
+.confia__it p{margin:0;color:#5F564C;font-size:.97rem;max-width:34ch}
+/* Cuatro razones caben en 4, en 2x2 o en 1: cualquiera de las tres cierra
+   la reja. Lo unico prohibido son 3 columnas, que es lo que habia. */
+@media (min-width:1080px){ .confia{grid-template-columns:repeat(4,1fr)} }
+@media (max-width:620px){  .confia{grid-template-columns:1fr} }
+
+/* ---------- pasos: los tres con el mismo peso ---------- */
+.pasos{display:grid;gap:clamp(1.6rem,3vw,2.6rem);margin-top:clamp(2.4rem,5vw,3.6rem);
+  grid-template-columns:repeat(auto-fit,minmax(min(248px,100%),1fr))}
+.paso{opacity:0;transform:translateY(24px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.pasos.in .paso{opacity:1;transform:none}
+.pasos.in .paso:nth-child(2){transition-delay:.12s}
+.pasos.in .paso:nth-child(3){transition-delay:.24s}
+.pasos.hecho .paso:nth-child(n){transition-delay:0s !important}
+.paso__n{display:block;width:54px;height:54px;margin-bottom:1.15rem}
+.paso__n circle{fill:none;stroke:var(--oro-oscuro);stroke-width:1}
+.paso__n text{font-family:var(--display);font-size:23px;fill:var(--oro-oscuro)}
+.paso h3{font-family:var(--display);font-weight:400;font-size:1.4rem;margin:0 0 .5rem}
+.paso p{margin:0;color:#5F564C}
+
+/* ---------- el momento interactivo: el buscador ---------- */
+.busca{margin-top:clamp(2.2rem,4.5vw,3.2rem);max-width:940px}
+.busca__pasos{display:flex;gap:.5rem;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.busca__paso{width:34px;height:2px;background:var(--linea);border-radius:2px;
+  transition:background .5s var(--ease)}
+.busca__paso.activo{background:var(--oro)}
+.busca__paso.hecho{background:var(--oro-claro)}
+
+.busca__pregunta{font-family:var(--display);font-weight:400;
+  font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.15;margin:0 0 1.5rem;color:var(--crema)}
+.busca__ops{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+.op{
+  text-align:left;background:var(--panel);border:1px solid var(--linea);
+  padding:1.15rem 1.25rem;cursor:pointer;font:inherit;color:inherit;
+  display:grid;gap:.3rem;
+  transition:border-color .35s var(--ease),background .35s var(--ease),transform .35s var(--ease);
+}
+.op:hover{border-color:var(--linea-oro);background:var(--panel-alto);transform:translateY(-2px)}
+.op b{font-family:var(--display);font-weight:400;font-size:1.16rem;color:var(--crema);
+  letter-spacing:.01em}
+.op span{font-size:.86rem;color:var(--texto-2);line-height:1.5}
+@media (pointer:coarse){ .op{min-height:44px} }
+
+/* la respuesta */
+.busca__res{display:grid;gap:clamp(1.6rem,4vw,2.8rem);grid-template-columns:1fr;
+  align-items:center;animation:resEntra .55s var(--ease) both}
+@media (min-width:820px){ .busca__res{grid-template-columns:.85fr 1.15fr} }
+@keyframes resEntra{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.busca__foto{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--panel-alto)}
+.busca__foto img{width:100%;height:100%;object-fit:cover}
+.busca__brillo{position:absolute;inset:-30%;pointer-events:none;
+  background:linear-gradient(102deg,transparent 38%,rgba(255,248,232,.45) 50%,transparent 62%);
+  animation:brillo 1.6s var(--ease-soft) .25s both}
+.busca__sello{position:absolute;top:.85rem;left:.85rem;display:flex;align-items:center;gap:.45rem;
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#14110D;background:var(--oro);border-radius:999px;padding:.4rem .8rem}
+.busca__sello svg{width:11px;height:11px;fill:#14110D}
+.busca__nom{font-family:var(--display);font-weight:400;margin:.5rem 0 .1rem;
+  font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:.03em;line-height:1.1}
+.busca__meta{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--texto-2);margin:0 0 1.2rem}
+.busca__desc{color:var(--texto-2);margin:0;font-size:1rem;line-height:1.7;max-width:46ch}
+.busca__precio{font-family:var(--display);font-size:clamp(1.5rem,3vw,2rem);
+  color:var(--crema);margin:1.4rem 0 1.4rem}
+.busca__acciones{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.busca__link{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--texto-2);background:none;border:0;cursor:pointer;
+  padding:.7rem .2rem;transition:color .3s var(--ease)}
+.busca__link:hover{color:var(--oro)}
+@media (pointer:coarse){ .busca__link{min-height:44px} }
+
+/* ---------- preguntas ---------- */
+.faq{margin-top:clamp(2.2rem,4.5vw,3.4rem);max-width:76ch}
+.faq details{border-top:1px solid var(--linea);padding:1.4rem 0}
+.faq details:last-of-type{border-bottom:1px solid var(--linea)}
+.faq summary{font-family:var(--display);font-size:clamp(1.06rem,2.2vw,1.34rem);font-weight:400;
+  cursor:pointer;list-style:none;display:flex;justify-content:space-between;
+  align-items:baseline;gap:1.2rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--oro);font-family:var(--body);font-size:1.15rem;
+  transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.9rem 0 0;color:var(--texto-2);max-width:64ch}
+
+/* ---------- cierre ---------- */
+.cierre{text-align:center;background:var(--canvas-2)}
+.cierre .sec__titulo,.cierre .lead{margin-inline:auto}
+.cierre .btn{margin-top:2.3rem}
+.cierre .rastro{margin-inline:auto}
+
+/* ---------- pie ---------- */
+.pie{background:#0F0D0C;color:var(--texto-2);
+  padding:clamp(3rem,6vw,4.5rem) clamp(1.25rem,6vw,3rem);position:relative;z-index:1}
+.pie__in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2rem;
+  align-items:flex-end;justify-content:space-between}
+.pie__logo{width:134px;height:auto}
+.pie__logo path{fill:var(--crema)}
+.pie__tag{font-family:var(--display);color:var(--crema);margin:1rem 0 0;font-size:1.06rem}
+.pie__lista{display:flex;flex-direction:column;gap:.55rem;font-size:.94rem}
+.pie__fina{margin:2.4rem auto 0;max-width:1200px;font-size:.78rem;color:var(--texto-3);
+  font-family:var(--mono);letter-spacing:.08em}
+
+/* ============================================================
+   LAS CINCO COMPUERTAS DEL HERO FIJO
+   Deben coincidir CARACTER POR CARACTER con el arreglo GATES del JS.
+   ============================================================ */
+@media (max-width:720px){ .hero{display:none} .hero-fijo{display:block} }
+@media (orientation:portrait) and (max-width:1024px){ .hero{display:none} .hero-fijo{display:block} }
+@media (orientation:portrait) and (pointer:coarse){ .hero{display:none} .hero-fijo{display:block} }
+@media (orientation:landscape) and (pointer:coarse) and (max-height:560px){ .hero{display:none} .hero-fijo{display:block} }
+@media (prefers-reduced-motion:reduce){ .hero{display:none} .hero-fijo{display:block} }
+
+@media (max-height:560px){ .banda__rotulo{display:none} }
+
+/* ---------- movimiento reducido, honrado por completo ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;transition-delay:0s !important;
+    scroll-behavior:auto !important;
+  }
+  .rev,.tarjeta,.confia__it,.paso{opacity:1 !important;transform:none !important}
+  .busca__res,.busca__brillo{animation:none !important;opacity:1 !important;transform:none !important}
+  .busca__brillo{display:none !important}
+  .rastro__linea{stroke-dashoffset:0 !important}
+  .rastro__chispa{opacity:1 !important;transform:translate(280px,8px) scale(.24) !important}
+  .ambiente{animation:none !important}
+  .firma__destello{animation:none !important;opacity:1 !important;transform:none !important}
+  /* transformaciones de posicion que si deben sobrevivir */
+  .banda{transform:translateY(-50%) !important}
+}
+
+body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:paused !important}
+</style>
+</head>
+<body>
+
+<div class="ambiente" aria-hidden="true"></div>
+<a class="saltar" href="#main">Saltar al contenido</a>
+
+<nav class="nav">
+  <a href="#arriba" aria-label="LUZE, inicio">
+    <svg class="nav__logo" viewBox="0 0 344 100" role="img" aria-label="LUZE">
+      <g fill-rule="evenodd">
+        <path transform="translate(-1.5,0)" d="M1.5 0 H29.5 V4 H23 V94 H57 V87 H62 V100 H8 V4 H1.5 Z"/>
+        <path transform="translate(85,0)" d="M1.5 0 H29.5 V4 H23 V62 C23 84 29 94.5 40 94.5 C51 94.5 62 84 62 64 V4 H53.5 V0 H76 V4 H67.5 V64 C67.5 90 56 100 39.5 100 C22 100 8 88 8 62 V4 H1.5 Z"/>
+        <path transform="translate(187,0)" d="M0 0 H66 V6 L17 94 H61 V87 H66 V100 H0 V94 L49 6 H5 V13 H0 Z"/>
+        <path transform="translate(277.5,0)" d="M1.5 0 H62 V13 H57 V6 H23 V45 H47 V39 H52 V56 H47 V50 H23 V94 H61 V87 H66 V100 H1.5 V94 H8 V6 H1.5 Z"/>
+      </g>
+    </svg>
+  </a>
+  <div class="nav__links">
+    <a href="#coleccion">Colección</a>
+    <a class="ocultable" href="#confianza">Confianza</a>
+    <a class="ocultable" href="#preguntas">Preguntas</a>
+    <a class="nav__cta" href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20y%20quiero%20preguntar%20por%20un%20bolso" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</nav>
+
+<span id="arriba"></span>
+
+<!-- =================== HERO CON SCROLL =================== -->
+<section class="hero" aria-label="Presentación">
+  <div class="escena" id="escena">
+    <div class="escena__poster" id="poster" aria-hidden="true"></div>
+    <video class="escena__video" id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video>
+    <div class="escena__vineta" aria-hidden="true"></div>
+
+    <!-- El destello real de LUZE, tomado de MARCA/logos, firmando la toma
+         donde antes quedaba la marca de agua del generador. -->
+    <p class="firma">
+      <svg class="firma__destello" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M50 0 C53 44 56 47 100 50 C56 53 53 56 50 100 C47 56 44 53 0 50 C44 47 47 44 50 0 Z"/>
+      </svg>
+      <span class="firma__txt">Gracias por pasar</span>
+    </p>
+
+    <div class="bandas" id="bandas">
+      <!-- El video son 4 segundos en dos tomas, con el unico corte en 0.49.
+           Ninguna banda lo cruza. -->
+
+      <div class="banda e-caida" data-a="0" data-b="0.44" data-ramp="0.05">
+        <p class="banda__rotulo">Bolsos de mujer · Cali</p>
+        <h1 data-split="word" data-break="Ser">Diseñado para ser inolvidable.</h1>
+      </div>
+
+      <div class="banda e-subida" data-a="0.54" data-b="1" data-ramp="0.06">
+        <h2 data-split="word">Escoge el tuyo.</h2>
+        <p class="t2">Entrega hoy en Cali. Envíos a toda Colombia.</p>
+        <div class="t3">
+          <a class="btn" href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20LUZE%20y%20quiero%20pedir%20un%20bolso" target="_blank" rel="noopener">
+            <svg class="btn__wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.4 4"/></svg>
+            Pídelo por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== HERO FIJO (celulares) =================== -->
+<section class="hero-fijo" aria-label="Presentación">
+  <div class="hero-fijo__img" id="fijoImg" aria-hidden="true"></div>
+  <div class="hero-fijo__velo" aria-hidden="true"></div>
+  <div class="hero-fijo__caja">
+    <p class="banda__rotulo" style="text-shadow:none">Bolsos de mujer · Cali</p>
+    <h1>Diseñado para<br>ser inolvidable.</h1>
+    <p>Entrega hoy en Cali. Envíos a toda Colombia.</p>
+    <a class="btn" href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20LUZE%20y%20quiero%20pedir%20un%20bolso" target="_blank" rel="noopener">
+      <svg class="btn__wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.4 4"/></svg>
+      Pídelo por WhatsApp
+    </a>
+  </div>
+</section>
+
+<main id="main" tabindex="-1">
+
+  <!-- =================== PASARELA: LAS SEIS =================== -->
+  <!-- Los seis bolsos de mayor valor de la coleccion (los de $80.000 y
+       $100.000), alternando claro y oscuro para que la tira respire.
+       Los mismos seis estan en la grilla de abajo, asi que nadie se pierde
+       nada si esta seccion no se puede recorrer. -->
+  <section class="pasarela" id="pasarela" aria-label="Las piezas de la temporada">
+    <div class="pasarela__fijo">
+      <div class="pasarela__via" id="pasarelaVia">
+        <div class="pasarela__intro">
+          <p class="sec__rotulo">Las piezas de la temporada</p>
+          <h2>Seis para mirar de cerca.</h2>
+          <p>Las m&aacute;s trabajadas de la colecci&oacute;n: charol, tweed, perlas y herrajes dorados. Toca cualquiera y te muestro la ficha completa.</p>
+          <p class="pasarela__pista">
+            <svg viewBox="0 0 38 8" aria-hidden="true">
+              <path d="M0 4 H30"/>
+              <path class="punta" d="M26 1 L30 4 L26 7"/>
+            </svg>
+            <span class="solo-fijo">Baja para recorrerlas</span>
+            <span class="solo-tactil">Desliza para verlas</span>
+          </p>
+        </div>
+        <div class="pasarela__piezas" id="pasarelaPiezas"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== COLECCION, de una =================== -->
+  <section class="sec" id="coleccion">
+    <div class="caja">
+      <p class="sec__rotulo rev">La colección · agosto y septiembre 2026</p>
+      <h2 class="sec__titulo rev">Veinte piezas. Pocas unidades de cada una.</h2>
+      <svg class="rastro" viewBox="0 0 300 16" aria-hidden="true">
+        <line class="rastro__linea" x1="0" y1="8" x2="280" y2="8"/>
+        <path class="rastro__chispa" d="M50 0 C53 44 56 47 100 50 C56 53 53 56 50 100 C47 56 44 53 0 50 C44 47 47 44 50 0 Z"/>
+      </svg>
+      <p class="lead rev">Cada bolso lo escogimos uno por uno. Toca cualquiera y te muestro la ficha completa: la referencia, de qué está hecho y cuánto vale.</p>
+
+      <div class="filtros rev" id="filtros" role="group" aria-label="Filtrar la colección"></div>
+
+      <div class="rejilla" id="rejilla"></div>
+
+      <p class="nota rev">Precios en pesos colombianos. La colección completa de agosto y septiembre, <strong>las 20 referencias</strong>. Pocas unidades de cada modelo, así que la disponibilidad cambia rápido.</p>
+    </div>
+  </section>
+
+  <!-- =================== CONFIANZA, bloque claro =================== -->
+  <section class="sec sec--claro claro" id="confianza">
+    <div class="caja">
+      <p class="sec__rotulo rev">Por qué puedes confiar</p>
+      <h2 class="sec__titulo rev">Comprar por internet da miedo. Con razón.</h2>
+      <p class="lead rev">Sabemos que pagarle a alguien que no conoces y esperar a que llegue algo es incómodo. Por eso te decimos exactamente quiénes somos y cómo trabajamos.</p>
+
+      <div class="confia" id="confia">
+        <div class="confia__it">
+          <svg class="confia__icono" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.6"/><path d="M12 6.9V12l3.6 2.1"/>
+          </svg>
+          <h3>Hoy, no en ocho días.</h3>
+          <p>Si estás en Cali y nos escribes antes del mediodía, te lo entregamos hoy mismo. Más tarde de las 12, al día siguiente.</p>
+        </div>
+        <div class="confia__it">
+          <svg class="confia__icono" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.4 11.6a7.7 7.7 0 0 1-7.7 7.7H8.2L3.6 22.2l1.2-4.4a7.7 7.7 0 1 1 15.6-6.2Z"/>
+          </svg>
+          <h3>Hablas con nosotros.</h3>
+          <p>Al WhatsApp te responde una persona, no un robot con respuestas armadas.</p>
+        </div>
+        <div class="confia__it">
+          <svg class="confia__icono" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M1.9 12S5.6 5.9 12 5.9 22.1 12 22.1 12 18.4 18.1 12 18.1 1.9 12 1.9 12Z"/>
+            <circle cx="12" cy="12" r="2.7"/>
+          </svg>
+          <h3>Puedes vernos.</h3>
+          <p>Estamos en Instagram como <a href="https://instagram.com/luze.store_col" target="_blank" rel="noopener">@luze.store_col</a>, con nombre y cara.</p>
+        </div>
+        <div class="confia__it">
+          <svg class="confia__icono" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.2" y="5.4" width="19.6" height="13.2" rx="2.2"/>
+            <path d="M2.2 10.1h19.6M5.9 14.8h3.4"/>
+          </svg>
+          <h3>Pagas como te quede fácil.</h3>
+          <p>Bre-B, Nequi, Daviplata, transferencia a Bancolombia o efectivo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== COMO COMPRAR, sigue claro =================== -->
+  <section class="sec sec--claro claro" id="comprar" style="padding-top:0">
+    <div class="caja">
+      <p class="sec__rotulo rev">Cómo comprar</p>
+      <h2 class="sec__titulo rev">Tres pasos y ya.</h2>
+      <div class="pasos" id="pasos">
+        <div class="paso">
+          <svg class="paso__n" viewBox="0 0 54 54" aria-hidden="true">
+            <circle cx="27" cy="27" r="26"/><text x="27" y="35" text-anchor="middle">1</text>
+          </svg>
+          <h3>Escoge tu bolso.</h3>
+          <p>Míralos aquí arriba y quédate con el que te llame.</p>
+        </div>
+        <div class="paso">
+          <svg class="paso__n" viewBox="0 0 54 54" aria-hidden="true">
+            <circle cx="27" cy="27" r="26"/><text x="27" y="35" text-anchor="middle">2</text>
+          </svg>
+          <h3>Escríbenos.</h3>
+          <p>Un mensaje de WhatsApp con el nombre del bolso, nada más.</p>
+        </div>
+        <div class="paso">
+          <svg class="paso__n" viewBox="0 0 54 54" aria-hidden="true">
+            <circle cx="27" cy="27" r="26"/><text x="27" y="35" text-anchor="middle">3</text>
+          </svg>
+          <h3>Te lo llevamos.</h3>
+          <p>Hoy mismo en Cali si pides antes de las 12&nbsp;m. Al resto del país, entre 2 y 8 días hábiles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== MOMENTO INTERACTIVO: EL BUSCADOR =================== -->
+  <section class="sec sec--2" id="buscador">
+    <div class="caja">
+      <p class="sec__rotulo rev">Veinte bolsos, uno tuyo</p>
+      <h2 class="sec__titulo rev">Responde tres cosas y te digo cuál es.</h2>
+      <svg class="rastro" viewBox="0 0 300 16" aria-hidden="true">
+        <line class="rastro__linea" x1="0" y1="8" x2="280" y2="8"/>
+        <path class="rastro__chispa" d="M50 0 C53 44 56 47 100 50 C56 53 53 56 50 100 C47 56 44 53 0 50 C44 47 47 44 50 0 Z"/>
+      </svg>
+      <p class="lead rev">Sin registrarte y sin dar tu correo. Al final te armo el mensaje de WhatsApp con el bolso ya escrito.</p>
+
+      <div class="busca rev" id="busca">
+        <div class="busca__pasos" aria-hidden="true">
+          <span class="busca__paso activo"></span>
+          <span class="busca__paso"></span>
+          <span class="busca__paso"></span>
+        </div>
+        <div id="buscaCuerpo" role="group" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== PREGUNTAS =================== -->
+  <section class="sec" id="preguntas">
+    <div class="caja">
+      <p class="sec__rotulo rev">Preguntas</p>
+      <h2 class="sec__titulo rev">Lo que más nos preguntan.</h2>
+      <div class="faq rev">
+        <details>
+          <summary>¿Cómo sé que no me van a estafar?</summary>
+          <p>Es la pregunta correcta y no nos ofende. Estamos en Instagram como @luze.store_col, al WhatsApp te responde una persona, y si estás en Cali te entregamos en persona el mismo día.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuestan?</summary>
+          <p>Cada bolso tiene su precio en la colección de aquí arriba. Van desde $30.000 hasta $100.000.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto demora en llegarme?</summary>
+          <p>En Cali, el mismo día si nos escribes antes de las 12&nbsp;m; si es más tarde, al día siguiente. Al resto del país: entre 2 y 4 días hábiles a ciudades principales, y entre 5 y 8 a municipios, corregimientos y zonas rurales. Despachamos dentro de los 2 días hábiles siguientes a que confirmes el pago, y te pasamos el número de guía para que lo rastrees.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta el envío?</summary>
+          <p>Depende de tu ciudad y del tamaño del paquete, así que no ponemos una cifra fija que después no se cumpla: <strong>te confirmamos el valor exacto antes de que pagues</strong>, siempre. En Cali hacemos domicilio y el valor depende de la zona.</p>
+        </details>
+        <details>
+          <summary>¿Y si cuando me llega no me gusta?</summary>
+          <p>Tienes 5 días hábiles desde que lo recibes para retractarte, sin tener que explicar por qué. El bolso debe volver nuevo, con sus etiquetas, empaque y accesorios, y el transporte de la devolución corre por tu cuenta. Si lo que llegó fue el bolso equivocado o con un defecto, ahí el envío de ida y vuelta lo pagamos nosotros. Todo está escrito en <a href="politicas.html">nuestras políticas</a>.</p>
+        </details>
+        <details>
+          <summary>¿Cómo se paga?</summary>
+          <p>Bre-B, Nequi, Daviplata, transferencia a Bancolombia o efectivo.</p>
+        </details>
+        <details>
+          <summary>¿Sirve para regalo?</summary>
+          <p>Es de lo que más nos piden, sobre todo para cumpleaños y grados. Dinos para cuándo lo necesitas y cuadramos la entrega.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CIERRE =================== -->
+  <section class="sec cierre" id="cierre">
+    <div class="caja">
+      <p class="sec__rotulo rev">Un mensaje y listo</p>
+      <h2 class="sec__titulo rev">Escríbenos y te mostramos más.</h2>
+      <svg class="rastro" viewBox="0 0 300 16" aria-hidden="true">
+        <line class="rastro__linea" x1="0" y1="8" x2="280" y2="8"/>
+        <path class="rastro__chispa" d="M50 0 C53 44 56 47 100 50 C56 53 53 56 50 100 C47 56 44 53 0 50 C44 47 47 44 50 0 Z"/>
+      </svg>
+      <p class="lead rev">Tenemos más bolsos de los que caben aquí. Cuéntanos qué buscas y te mandamos fotos.</p>
+      <a class="btn rev" href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20LUZE%20y%20quiero%20ver%20m%C3%A1s%20bolsos" target="_blank" rel="noopener">
+        <svg class="btn__wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.4 4"/></svg>
+        Pídelo por WhatsApp
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- =================== FICHA DE CADA BOLSO =================== -->
+<div class="ficha" id="ficha" hidden>
+  <button class="ficha__fondo" id="fichaFondo" aria-label="Cerrar la ficha" tabindex="-1"></button>
+  <div class="ficha__caja" role="dialog" aria-modal="true" aria-labelledby="fichaNombre">
+    <button class="ficha__x" id="fichaX" aria-label="Cerrar">&times;</button>
+    <div class="ficha__foto"><img id="fichaImg" src="" alt="" width="800" height="1067"></div>
+    <div class="ficha__texto">
+      <p class="ficha__ref" id="fichaRef"></p>
+      <h3 class="ficha__nombre" id="fichaNombre"></h3>
+      <p class="ficha__tipo" id="fichaTipo"></p>
+      <p class="ficha__desc" id="fichaDesc"></p>
+      <p class="ficha__precio" id="fichaPrecio"></p>
+      <p class="ficha__unidades">Pocas unidades de cada modelo. Escríbenos y confirmamos disponibilidad al instante.</p>
+      <div class="ficha__cta">
+      <a class="btn" id="fichaWa" href="#" target="_blank" rel="noopener">
+        <svg class="btn__wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.4 4"/></svg>
+        Pídelo por WhatsApp
+      </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="pie">
+  <div class="pie__in">
+    <div>
+      <svg class="pie__logo" viewBox="0 0 344 100" role="img" aria-label="LUZE">
+        <g fill-rule="evenodd">
+          <path transform="translate(-1.5,0)" d="M1.5 0 H29.5 V4 H23 V94 H57 V87 H62 V100 H8 V4 H1.5 Z"/>
+          <path transform="translate(85,0)" d="M1.5 0 H29.5 V4 H23 V62 C23 84 29 94.5 40 94.5 C51 94.5 62 84 62 64 V4 H53.5 V0 H76 V4 H67.5 V64 C67.5 90 56 100 39.5 100 C22 100 8 88 8 62 V4 H1.5 Z"/>
+          <path transform="translate(187,0)" d="M0 0 H66 V6 L17 94 H61 V87 H66 V100 H0 V94 L49 6 H5 V13 H0 Z"/>
+          <path transform="translate(277.5,0)" d="M1.5 0 H62 V13 H57 V6 H23 V45 H47 V39 H52 V56 H47 V50 H23 V94 H61 V87 H66 V100 H1.5 V94 H8 V6 H1.5 Z"/>
+        </g>
+      </svg>
+      <p class="pie__tag">Bolsos para mujeres con luz propia.</p>
+    </div>
+    <div class="pie__lista">
+      <a href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20LUZE" target="_blank" rel="noopener">WhatsApp 300 738 9115</a>
+      <a href="https://instagram.com/luze.store_col" target="_blank" rel="noopener">Instagram @luze.store_col</a>
+      <a href="politicas.html">Envíos, cambios y garantía</a>
+      <span>Cali, Colombia</span>
+    </div>
+  </div>
+  <p class="pie__fina">LUZE · Bolsos de mujer · Cali, Colombia</p>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ============================================================
+   1. LA COLECCION
+   ============================================================ */
+/* Las 20 referencias del Catalogo LUZE 2026 (coleccion agosto-septiembre).
+   Referencia, nombre, tipo, precio y descripcion van literales del catalogo.
+   La foto de LZ-16 FLOWER esta retocada: la pañoleta y los libros del fondo
+   llevaban una marca ajena impresa y legible, y se desenfocaron con mascara
+   difuminada. El bolso quedo intacto. El original sin tocar esta en
+   luze-review/FLOWER-retocada-original.jpg */
+var BOLSOS = [
+  {r:"LZ-01",s:"arena",n:"ARENA",t:"Tote estructurado",p:80000,g:"mano",
+   d:"Cuero repujado en tono marfil con asas trenzadas y herrajes dorados. Espacioso, con correa larga desmontable: el bolso que sirve igual para la universidad que para una reunión."},
+  {r:"LZ-02",s:"elegance",n:"ELEGANCE",t:"Bolso maletín",p:80000,g:"mano",
+   d:"Negro acolchado con doble asa dorada trenzada y dije colgante. Formato portafolio que eleva cualquier look de oficina. Incluye correa larga ajustable."},
+  {r:"LZ-03",s:"ruby",n:"RUBY",t:"Bolso de mano",p:60000,g:"mano",
+   d:"Charol color vino profundo con asa superior y herraje dorado geométrico. Un clásico con carácter: el color que se lleva todas las miradas sin gritar."},
+  {r:"LZ-04",s:"cafe",n:"CAFÉ",t:"Bolso de cadena",p:70000,g:"cadena",
+   d:"Textura coco en coñac cálido con cadena dorada gruesa y cierre giratorio. El tono que combina con absolutamente todo tu clóset."},
+  {r:"LZ-05",s:"onyx",n:"ONYX",t:"Bolso de cadena",p:60000,g:"cadena",
+   d:"Charol texturizado negro con solapa en punta, mosquetón dorado y cadena removible. Brillo discreto para las noches que importan."},
+  {r:"LZ-06",s:"serpent",n:"SERPENT",t:"Bolso de cadena",p:100000,g:"cadena",
+   d:"Grabado tipo pitón en negro con cierre candado dorado. Se lleva cruzado de día y en la mano de noche. Correa intercambiable incluida."},
+  {r:"LZ-07",s:"black",n:"BLACK",t:"Bolso tweed",p:60000,g:"tejido",
+   d:"Tweed negro con hilos dorados entretejidos y cadena forrada en cuero. Textura rica, silueta limpia: elegancia de las que no pasan de moda."},
+  {r:"LZ-08",s:"swift",n:"SWIFT",t:"Bolso tweed",p:50000,g:"tejido",
+   d:"Tweed gris perla combinado con cuero crema y herrajes dorados. Trae cadena y correa ancha: dos bolsos en uno según cómo lo lleves."},
+  {r:"LZ-09",s:"triangle",n:"TRIANGLE",t:"Bolso acolchado",p:40000,g:"tejido",
+   d:"Acolchado geométrico en negro mate con cadena dorada corta. Minimalista y contundente. Incluye correa larga para llevarlo cruzado."},
+  {r:"LZ-10",s:"noir",n:"NOIR",t:"Bolso acolchado",p:30000,g:"tejido",
+   d:"Acolchado chevron en negro suave con cierre dorado y cadena entrelazada. El bolso comodín: va con jean, con vestido, con todo."},
+  {r:"LZ-11",s:"emerald",n:"EMERALD",t:"Box clutch",p:100000,g:"clutch",
+   d:"Verde esmeralda acolchado con esquinas doradas y asa de perlas. Una joya en formato bolso, pensada para grados, bodas y noches especiales."},
+  {r:"LZ-12",s:"pearl",n:"PEARL",t:"Box clutch",p:100000,g:"clutch",
+   d:"Marfil acolchado con asa de eslabones y remates dorados. Romántico y sofisticado, con cadena larga incluida para llevarlo al hombro."},
+  {r:"LZ-13",s:"star",n:"STAR",t:"Clutch de noche",p:80000,g:"clutch",
+   d:"Tejido plisado con brillo y asa circular cubierta de cristales. Para la fiesta en la que quieres que te pregunten dónde lo compraste."},
+  {r:"LZ-14",s:"arista",n:"ARISTA",t:"Clutch sobre",p:60000,g:"clutch",
+   d:"Formato sobre en marfil con detalle metálico dorado en V y cadena fina. Ligero, elegante y sorprendentemente práctico."},
+  {r:"LZ-15",s:"blue",n:"BLUE",t:"Clutch de pana",p:70000,g:"clutch",
+   d:"Pana azul acero con hebilla plateada y asa de mano anudada. Textura suave y color diferente: para salirte de lo obvio."},
+  {r:"LZ-16",s:"flower",n:"FLOWER",t:"Bolso de mano",p:60000,g:"mano",
+   d:"Blanco y negro con asa trenzada, lazo de seda y camelia aplicada. La pieza más femenina de la colección."},
+  {r:"LZ-17",s:"day",n:"DAY",t:"Bolso monograma",p:60000,g:"monograma",
+   d:"Estampado monograma en beige con cuero camel y cadena de esferas doradas. Discreto, versátil y perfecto para el día a día."},
+  {r:"LZ-18",s:"raiz",n:"RAÍZ",t:"Bolso monograma",p:50000,g:"monograma",
+   d:"Monograma clásico con cadena plateada y cierre giratorio. Formato alargado que se lleva cruzado sin esfuerzo."},
+  {r:"LZ-19",s:"luna",n:"LUNA",t:"Bolso hobo",p:50000,g:"monograma",
+   d:"Silueta media luna en monograma beige con asa de cuero camel y broche dorado. Se acomoda al hombro y se olvida de que está ahí."},
+  {r:"LZ-20",s:"twins",n:"TWINS",t:"Dúo de bolsos",p:70000,g:"monograma",
+   d:"Set de dos: uno en monograma beige, otro en negro liso. Mismo diseño, dos personalidades. La forma más inteligente de duplicar tu clóset."}
+];
+var WA = "https://wa.me/573007389115?text=";
+function pesos(n){ return "$" + n.toLocaleString("es-CO"); }
+function waDe(b){
+  return WA + encodeURIComponent(
+    "Hola, me interesa el bolso " + b.n + " (referencia " + b.r + "), de " + pesos(b.p) + "."
+  );
+}
+
+var rejilla = document.getElementById("rejilla");
+var filtros = document.getElementById("filtros");
+
+/* Las cuatro que van en grande, escogidas por la foto y no por el precio:
+   los seis caros ya tienen su momento en la pasarela.
+
+   OJO AL CAMBIARLAS, hay una regla de geometria que no es opcional.
+   El catalogo se lee en bloques de cinco (0-4, 5-9, 10-14, 15-19) y cada
+   bloque llena exactamente dos filas de cuatro columnas: una grande (que
+   ocupa 2x2) mas cuatro chicas son 8 celdas justas. Para que eso cierre:
+
+     1. Va UNA grande por bloque de cinco. Ni dos ni ninguna.
+     2. Tiene que ser una de las TRES PRIMERAS del bloque. Si va de cuarta
+        o de quinta, no quedan chicas suficientes despues para llenarle el
+        costado y la fila siguiente queda abierta. Lo probamos con LUNA,
+        que es la cuarta de su bloque: dejaba 598px de vacio al lado.
+
+   Aqui van en las posiciones 3, 3, 3 y 2 de sus bloques.
+   STAR si esta en la pasarela: en el bloque 10-14 las tres posiciones
+   validas son EMERALD, PEARL y STAR, y las tres estan alla. */
+var GRANDES = ["LZ-03","LZ-08","LZ-13","LZ-17"];
+
+function pintarRejilla(grupo){
+  var html = "";
+  var mosaico = (grupo === "todos");
+  rejilla.classList.toggle("rejilla--mosaico", mosaico);
+  for (var i=0;i<BOLSOS.length;i++){
+    var b = BOLSOS[i];
+    if (grupo !== "todos" && b.g !== grupo) continue;
+    var grande = mosaico && GRANDES.indexOf(b.r) >= 0;
+    html += '<button class="tarjeta' + (grande ? ' tarjeta--grande' : '') + '" type="button" data-i="' + i + '" '
+          +        'aria-label="Ver la ficha de ' + b.n + ', ' + b.t + ', ' + pesos(b.p) + '">'
+          +   '<span class="tarjeta__foto">'
+          +     '<img src="assets/bolsos/' + b.s + '.jpg" alt="Bolso ' + b.n + ' de LUZE, ' + b.t.toLowerCase() + '" '
+          +          'width="800" height="1067" loading="lazy" decoding="async">'
+          +     '<span class="tarjeta__brillo" aria-hidden="true"></span>'
+          +     '<span class="tarjeta__ver" aria-hidden="true">Ver la ficha</span>'
+          +   '</span>'
+          +   '<span class="tarjeta__pie">'
+          +     '<span class="tarjeta__ref">' + b.r + '</span>'
+          +     '<span class="tarjeta__nombre">' + b.n + '</span>'
+          +     '<span class="tarjeta__tipo">' + b.t + '</span>'
+          +     '<span class="tarjeta__precio">' + pesos(b.p) + '</span>'
+          +   '</span>'
+          + '</button>';
+  }
+  rejilla.innerHTML = html;
+  if (primeraVez){
+    /* la primera vez manda el observador, para que la entrada se vea al llegar */
+    primeraVez = false;
+    return;
+  }
+  /* al filtrar, las tarjetas vuelven a entrar escalonadas */
+  rejilla.classList.remove("in","hecho");
+  void rejilla.offsetWidth;
+  requestAnimationFrame(function(){
+    rejilla.classList.add("in");
+    setTimeout(function(){ rejilla.classList.add("hecho"); }, 1200);
+  });
+}
+var primeraVez = true;
+
+/* Los grupos salen de los tipos que usa el propio catalogo, no de categorias
+   inventadas. Quedan parejos: 3, 3, 4, 5 y 4. */
+var GRUPOS = [
+  {id:"todos",     et:"Todos"},
+  {id:"mano",      et:"Mano y tote"},
+  {id:"cadena",    et:"De cadena"},
+  {id:"tejido",    et:"Tweed y acolchados"},
+  {id:"clutch",    et:"Clutches"},
+  {id:"monograma", et:"Monograma"}
+];
+if (filtros){
+  var fh = "";
+  for (var g=0; g<GRUPOS.length; g++){
+    var cuantos = 0;
+    for (var j=0;j<BOLSOS.length;j++){
+      if (GRUPOS[g].id === "todos" || BOLSOS[j].g === GRUPOS[g].id) cuantos++;
+    }
+    fh += '<button class="chip" type="button" data-g="' + GRUPOS[g].id + '" '
+        +        'aria-pressed="' + (g===0 ? "true" : "false") + '">'
+        +   GRUPOS[g].et + ' <b>' + cuantos + '</b></button>';
+  }
+  filtros.innerHTML = fh;
+  filtros.addEventListener("click", function(e){
+    var chip = e.target.closest ? e.target.closest(".chip") : null;
+    if (!chip) return;
+    var todos = filtros.querySelectorAll(".chip");
+    for (var k=0;k<todos.length;k++) todos[k].setAttribute("aria-pressed","false");
+    chip.setAttribute("aria-pressed","true");
+    pintarRejilla(chip.getAttribute("data-g"));
+  });
+}
+if (rejilla) pintarRejilla("todos");
+
+/* ---------- la ficha de cada bolso ---------- */
+var ficha = document.getElementById("ficha");
+var fichaCaja = ficha ? ficha.querySelector(".ficha__caja") : null;
+var ultimoFoco = null;
+var TITULO_BASE = document.title;
+/* Si la ficha que esta abierta metio ella misma una entrada en el historial.
+   Cuando la clienta llega directo con ?bolso=..., no metio ninguna. */
+var fichaEmpujo = false;
+/* La clienta entro directo por link a un bolso: al cerrar la ficha hay que
+   dejarla parada en la coleccion, no en el hero donde nunca estuvo. */
+var fichaVinoDeLink = false;
+
+function irALaColeccion(){
+  var col = document.getElementById("coleccion");
+  if (!col) return;
+  /* sin animacion: es una correccion de posicion, no un viaje */
+  var antes = document.documentElement.style.scrollBehavior;
+  document.documentElement.style.scrollBehavior = "auto";
+  col.scrollIntoView();
+  document.documentElement.style.scrollBehavior = antes;
+}
+
+/* Un bolso se puede nombrar por su nombre corto (pearl) o por su referencia
+   (LZ-12), en mayusculas o minusculas. El link aguanta como lo escriban. */
+function indiceDe(clave){
+  if (!clave) return -1;
+  var k = String(clave).trim().toLowerCase();
+  for (var i=0;i<BOLSOS.length;i++){
+    if (BOLSOS[i].s === k || BOLSOS[i].r.toLowerCase() === k) return i;
+  }
+  return -1;
+}
+function bolsoDeLaDireccion(){
+  var m = /[?&]bolso=([^&#]+)/i.exec(location.search);
+  if (!m) return "";
+  try { return decodeURIComponent(m[1]); } catch(e){ return m[1]; }
+}
+
+function abrirFicha(i, sinHistorial){
+  var b = BOLSOS[i];
+  if (!b || !ficha) return;
+  document.getElementById("fichaImg").src = "assets/bolsos/" + b.s + ".jpg";
+  document.getElementById("fichaImg").alt = "Bolso " + b.n + " de LUZE, " + b.t.toLowerCase();
+  document.getElementById("fichaRef").textContent = b.r;
+  document.getElementById("fichaNombre").textContent = b.n;
+  document.getElementById("fichaTipo").textContent = b.t;
+  document.getElementById("fichaDesc").textContent = b.d;
+  document.getElementById("fichaPrecio").textContent = pesos(b.p);
+  document.getElementById("fichaWa").href = waDe(b);
+  ultimoFoco = document.activeElement;
+  ficha.hidden = false;
+  document.body.classList.add("ficha-abierta");
+  document.getElementById("fichaX").focus();
+  /* el titulo tambien cambia: si comparten desde el navegador, dice el bolso */
+  document.title = b.n + " · " + b.t + " · LUZE";
+  if (!sinHistorial){
+    try { history.pushState({bolso:b.s}, "", "?bolso=" + b.s); fichaEmpujo = true; }
+    catch(e){ fichaEmpujo = false; }
+  }
+}
+function cerrarFicha(sinHistorial){
+  if (!ficha || ficha.hidden) return;
+  ficha.hidden = true;
+  document.body.classList.remove("ficha-abierta");
+  document.title = TITULO_BASE;
+  if (fichaVinoDeLink){ fichaVinoDeLink = false; irALaColeccion(); }
+  if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
+  if (sinHistorial) return;
+  if (fichaEmpujo){
+    /* deshacemos la entrada que metimos al abrir: asi el boton "atras" del
+       telefono cierra la ficha en vez de sacar a la clienta de la pagina */
+    fichaEmpujo = false;
+    history.back();
+  } else {
+    /* llego directo por link: no hay nada que deshacer, solo limpiamos */
+    try { history.replaceState(null, "", location.pathname); } catch(e){}
+  }
+}
+if (rejilla){
+  rejilla.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest(".tarjeta") : null;
+    if (t) abrirFicha(parseInt(t.getAttribute("data-i"), 10));
+  });
+}
+if (ficha){
+  /* envueltos a proposito: el listener pasa el evento como primer argumento
+     y cerrarFicha lo leeria como "sinHistorial" */
+  document.getElementById("fichaX").addEventListener("click", function(){ cerrarFicha(); });
+  document.getElementById("fichaFondo").addEventListener("click", function(){ cerrarFicha(); });
+  document.addEventListener("keydown", function(e){
+    if (ficha.hidden) return;
+    if (e.key === "Escape"){ cerrarFicha(); return; }
+    if (e.key !== "Tab") return;
+    /* el foco no se escapa de la ficha mientras esta abierta */
+    var f = fichaCaja.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])');
+    if (!f.length) return;
+    var primero = f[0], ultimo = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === primero){ e.preventDefault(); ultimo.focus(); }
+    else if (!e.shiftKey && document.activeElement === ultimo){ e.preventDefault(); primero.focus(); }
+  });
+
+  /* El boton atras del telefono, y el adelante. Nunca tocamos el historial
+     desde aqui: solo obedecemos lo que el navegador ya decidio. */
+  window.addEventListener("popstate", function(ev){
+    var clave = (ev.state && ev.state.bolso) || bolsoDeLaDireccion();
+    var i = indiceDe(clave);
+    fichaEmpujo = false;
+    if (i >= 0) abrirFicha(i, true); else cerrarFicha(true);
+  });
+
+  /* Llegar directo a un bolso: luze.com.co/?bolso=pearl
+     Sirve tambien la referencia (?bolso=LZ-12) por si la copian del catalogo.
+     Si el nombre no existe, la pagina abre normal y no pasa nada. */
+  (function fichaDeEntrada(){
+    var i = indiceDe(bolsoDeLaDireccion());
+    if (i < 0) return;
+    fichaVinoDeLink = true;
+    /* el navegador todavia puede mover el scroll el solo despues de cargar,
+       asi que lo pedimos en el cuadro siguiente. Si aun asi se pierde, al
+       cerrar la ficha se corrige: por eso la bandera de arriba. */
+    requestAnimationFrame(irALaColeccion);
+    /* sin empujar: la direccion ya la trae el navegador */
+    abrirFicha(i, true);
+  })();
+}
+
+/* ============================================================
+   2. PARTIR TEXTO EN PALABRAS (semilla fija)
+   ============================================================ */
+function rng(seed){
+  var s = seed >>> 0;
+  return function(){ s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+}
+function partir(el, seed, quiebre){
+  var texto = el.textContent.trim();
+  var r = rng(seed);
+  var palabras = texto.split(" ");
+  var visual = document.createElement("span");
+  visual.setAttribute("aria-hidden","true");
+  for (var i=0;i<palabras.length;i++){
+    /* quiebre decidido a mano, nunca donde alcance el ancho */
+    if (quiebre && palabras[i].toLowerCase() === quiebre.toLowerCase() && i > 0){
+      visual.appendChild(document.createElement("br"));
+    }
+    var w = document.createElement("span");
+    w.className = "w";
+    w.style.setProperty("--th", (i / Math.max(1,palabras.length)) * 0.42 + r() * 0.06);
+    w.textContent = palabras[i] + (i < palabras.length - 1 ? " " : "");
+    visual.appendChild(w);
+  }
+  var lector = document.createElement("span");
+  lector.className = "sr";
+  lector.textContent = texto;
+  el.textContent = "";
+  el.appendChild(lector);
+  el.appendChild(visual);
+}
+var partibles = document.querySelectorAll('[data-split="word"]');
+for (var p=0;p<partibles.length;p++){
+  partir(partibles[p], 7919 + p * 131, partibles[p].getAttribute("data-break"));
+}
+
+/* ============================================================
+   3. EL HERO CON SCROLL
+   ============================================================ */
+var VIDEO_URL = "assets/hero-scrub.mp4";
+var POSTER_URL = "assets/hero-poster.jpg";
+var MOVIL_URL = "assets/hero-movil.jpg";
+
+var hero   = document.querySelector(".hero");
+var escena = document.getElementById("escena");
+var video  = document.getElementById("hero");
+var poster = document.getElementById("poster");
+var fijoImg = document.getElementById("fijoImg");
+
+/* el hero fijo pinta su fondo siempre, sin depender de ninguna compuerta */
+if (fijoImg) fijoImg.style.backgroundImage = "url('" + MOVIL_URL + "')";
+
+var bandas = [];
+var nodos = document.querySelectorAll(".banda");
+for (var n=0;n<nodos.length;n++){
+  var el = nodos[n];
+  bandas.push({
+    el: el,
+    a: parseFloat(el.getAttribute("data-a")),
+    b: parseFloat(el.getAttribute("data-b")),
+    ramp: el.getAttribute("data-ramp") ? parseFloat(el.getAttribute("data-ramp")) : null,
+    primera: n === 0, ultima: n === nodos.length - 1,
+    op: -1, k: -1
+  });
+}
+
+function clamp(v,lo,hi){ return v < lo ? lo : (v > hi ? hi : v); }
+function suave(x,e0,e1){ var t = clamp((x - e0) / (e1 - e0), 0, 1); return t*t*(3-2*t); }
+
+function avanceHero(){
+  if (!hero) return 0;
+  var rect = hero.getBoundingClientRect();
+  var recorrido = hero.offsetHeight - window.innerHeight;
+  if (recorrido <= 0) return 0;
+  return clamp(-rect.top / recorrido, 0, 1);
+}
+
+/* la banda uno se arma sola al cargar, luego la manda el scroll */
+var cargaK = 0, cargaT0 = 0;
+function rampaCarga(now){
+  if (!cargaT0) cargaT0 = now;
+  cargaK = clamp((now - cargaT0) / 1200, 0, 1);
+  if (cargaK < 1) requestAnimationFrame(rampaCarga);
+  pintarBandas(mostrado);
+}
+
+function pintarBandas(pr){
+  for (var i=0;i<bandas.length;i++){
+    var B = bandas[i];
+    var f = Math.min(0.02, (B.b - B.a) / 3);
+    var entra = B.primera ? 1 : suave(pr, B.a, B.a + f);
+    var sale  = B.ultima  ? 0 : suave(pr, B.b - f, B.b);
+    var op = entra * (1 - sale);
+    var ramp = B.ramp || Math.min(0.025, (B.b - B.a) * 0.35);
+    var k = clamp((pr - B.a) / ramp, 0, 1);
+    if (B.primera) k = Math.max(k, cargaK);
+    if (Math.abs(op - B.op) > 0.004){ B.op = op; B.el.style.opacity = op; }
+    if (Math.abs(k - B.k) > 0.008){ B.k = k; B.el.style.setProperty("--k", k); }
+  }
+}
+
+/* compuerta de busquedas, a prueba de bloqueo */
+var buscando = false, pendiente = null;
+function pedirSalto(t){
+  if (!video || !video.duration || isNaN(video.duration)) return;
+  if (buscando){ pendiente = t; return; }
+  buscando = true;
+  try { video.currentTime = t; } catch(e){ buscando = false; }
+}
+if (video){
+  video.addEventListener("seeked", function(){
+    buscando = false;
+    if (pendiente !== null){ var t = pendiente; pendiente = null; pedirSalto(t); }
+  });
+  video.addEventListener("error", function(){
+    buscando = false; pendiente = null; fallarVideo();
+  });
+}
+
+/* lerp con bucle que descansa */
+var objetivo = 0, mostrado = 0, rafId = null, ultimo = 0, heroVisible = true;
+function tic(now){
+  var dt = Math.min(100, now - (ultimo || now));
+  ultimo = now;
+  var k = 0.16;
+  mostrado += (objetivo - mostrado) * (1 - Math.pow(1 - k, dt / 16.667));
+  if (Math.abs(objetivo - mostrado) < 0.0005){ mostrado = objetivo; rafId = null; ultimo = 0; }
+  else { rafId = requestAnimationFrame(tic); }
+  if (video && video.duration) pedirSalto(mostrado * video.duration);
+  pintarBandas(mostrado);
+}
+function alRodar(){
+  objetivo = avanceHero();
+  if (rafId === null && heroVisible) rafId = requestAnimationFrame(tic);
+}
+
+/* carga del video como Blob: funciona aunque el host no soporte rangos */
+var heroIniciado = false, blobArrancado = false;
+function iniciarHero(){
+  if (heroIniciado) return;
+  heroIniciado = true;
+  if (poster) poster.style.backgroundImage = "url('" + POSTER_URL + "')";
+  var img = new Image();
+  img.onload = arrancarBlob; img.onerror = arrancarBlob;
+  img.src = POSTER_URL;
+  setTimeout(arrancarBlob, 4000);
+}
+function arrancarBlob(){
+  if (blobArrancado) return;
+  blobArrancado = true;
+  cargarBlob().catch(fallarVideo);
+}
+function cargarBlob(){
+  if (!window.fetch) return Promise.reject(new Error("sin fetch"));
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var reloj = ctrl ? setTimeout(function(){ ctrl.abort(); }, 25000) : null;
+  var opts = { priority: "low" };
+  if (ctrl) opts.signal = ctrl.signal;
+  return fetch(VIDEO_URL, opts).then(function(res){
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.blob();
+  }).then(function(blob){
+    if (reloj) clearTimeout(reloj);
+    video.src = URL.createObjectURL(blob);
+    video.load();
+    video.addEventListener("canplay", function(){
+      if (video.duration) pedirSalto(avanceHero() * video.duration);
+      escena.classList.add("listo");
+    }, { once:true });
+  });
+}
+function fallarVideo(){ if (escena) escena.classList.add("fallo"); }
+
+/* ============================================================
+   4. LAS CINCO COMPUERTAS, VIVAS
+   Deben coincidir CARACTER POR CARACTER con el CSS de arriba.
+   ============================================================ */
+var GATES = [
+  "(max-width: 720px)",
+  "(orientation: portrait) and (max-width: 1024px)",
+  "(orientation: portrait) and (pointer: coarse)",
+  "(orientation: landscape) and (pointer: coarse) and (max-height: 560px)",
+  "(prefers-reduced-motion: reduce)"
+];
+var scrubOn = false;
+function activarScrub(){
+  if (scrubOn) return;
+  scrubOn = true;
+  iniciarHero();
+  window.addEventListener("scroll", alRodar, { passive:true });
+  for (var i=0;i<bandas.length;i++){ bandas[i].op = -1; bandas[i].k = -1; }
+  soltarFijados();
+  pintarBandas(avanceHero());
+  alRodar();
+}
+function desactivarScrub(){
+  if (!scrubOn) return;
+  scrubOn = false;
+  window.removeEventListener("scroll", alRodar);
+  if (rafId !== null){ cancelAnimationFrame(rafId); rafId = null; }
+}
+function aplicarModo(){
+  var fijo = false;
+  for (var i=0;i<GATES.length;i++){ if (matchMedia(GATES[i]).matches){ fijo = true; break; } }
+  if (fijo) desactivarScrub(); else activarScrub();
+}
+var MQLS = [];
+for (var g=0; g<GATES.length; g++){
+  var mq = matchMedia(GATES[g]);
+  MQLS.push(mq);
+  if (mq.addEventListener) mq.addEventListener("change", aplicarModo);
+  else if (mq.addListener) mq.addListener(aplicarModo);
+}
+if ("IntersectionObserver" in window && hero){
+  new IntersectionObserver(function(e){
+    heroVisible = e[0].isIntersecting;
+    if (heroVisible && scrubOn && rafId === null) rafId = requestAnimationFrame(tic);
+  }, { rootMargin:"120px" }).observe(hero);
+}
+
+/* ============================================================
+   5. ENTRADAS Y RASTROS DE LUZ
+   ============================================================ */
+var rastros = [];
+var svgs = document.querySelectorAll(".rastro");
+for (var t2=0;t2<svgs.length;t2++) rastros.push(svgs[t2]);
+function pintarRastros(){
+  for (var i=0;i<rastros.length;i++){
+    var el = rastros[i];
+    var r = el.getBoundingClientRect();
+    var d = clamp(1 - (r.top - window.innerHeight * 0.36) / (window.innerHeight * 0.42), 0, 1);
+    if (el.__d === undefined || Math.abs(d - el.__d) > 0.01){
+      el.__d = d; el.style.setProperty("--dibujo", d);
+    }
+  }
+}
+var rastroRaf = null;
+function pedirRastros(){
+  if (rastroRaf !== null) return;
+  rastroRaf = requestAnimationFrame(function(){ rastroRaf = null; pintarRastros(); });
+}
+window.addEventListener("scroll", pedirRastros, { passive:true });
+window.addEventListener("resize", pedirRastros);
+pintarRastros();
+
+if ("IntersectionObserver" in window){
+  var obs = new IntersectionObserver(function(entradas){
+    for (var i=0;i<entradas.length;i++){
+      if (!entradas[i].isIntersecting) continue;
+      var el = entradas[i].target;
+      el.classList.add("in");
+      obs.unobserve(el);
+      if (el.classList.contains("rejilla") || el.classList.contains("confia") || el.classList.contains("pasos")){
+        setTimeout(function(nodo){ return function(){ nodo.classList.add("hecho"); }; }(el), 1500);
+      }
+    }
+  }, { rootMargin:"0px 0px -12% 0px" });
+  var revelables = document.querySelectorAll(".rev,.rejilla,.confia,.pasos");
+  for (var r2=0;r2<revelables.length;r2++) obs.observe(revelables[r2]);
+} else {
+  var todos = document.querySelectorAll(".rev,.rejilla,.confia,.pasos");
+  for (var r3=0;r3<todos.length;r3++) todos[r3].classList.add("in");
+}
+
+/* ============================================================
+   6. EL MOMENTO INTERACTIVO: el buscador de tres preguntas
+   Cada bolso lleva etiquetas de uso, estilo y rango de precio, sacadas
+   de su propia descripcion del catalogo. La respuesta puntua y ordena.
+   ============================================================ */
+var ETIQUETAS = {
+  "LZ-01":{uso:["dia","regalo"],est:"clasico"},
+  "LZ-02":{uso:["dia","regalo"],est:"clasico"},
+  "LZ-03":{uso:["dia","noche"], est:"llamativo"},
+  "LZ-04":{uso:["dia"],         est:"textura"},
+  "LZ-05":{uso:["noche"],       est:"clasico"},
+  "LZ-06":{uso:["dia","noche"], est:"textura"},
+  "LZ-07":{uso:["dia","noche"], est:"textura"},
+  "LZ-08":{uso:["dia"],         est:"textura"},
+  "LZ-09":{uso:["dia"],         est:"clasico"},
+  "LZ-10":{uso:["dia"],         est:"clasico"},
+  "LZ-11":{uso:["noche","regalo"],est:"llamativo"},
+  "LZ-12":{uso:["noche","regalo"],est:"llamativo"},
+  "LZ-13":{uso:["noche"],       est:"llamativo"},
+  "LZ-14":{uso:["noche"],       est:"clasico"},
+  "LZ-15":{uso:["noche"],       est:"llamativo"},
+  "LZ-16":{uso:["dia","regalo"],est:"llamativo"},
+  "LZ-17":{uso:["dia"],         est:"clasico"},
+  "LZ-18":{uso:["dia"],         est:"clasico"},
+  "LZ-19":{uso:["dia"],         est:"clasico"},
+  "LZ-20":{uso:["regalo","dia"],est:"textura"}
+};
+
+var PREGUNTAS = [
+  {clave:"uso", texto:"¿Para qué lo buscas?", ops:[
+    {v:"dia",    t:"Para el día a día",  s:"Universidad, oficina, salir a hacer vueltas."},
+    {v:"noche",  t:"Para salir de noche", s:"Una fiesta, una cena, un grado."},
+    {v:"regalo", t:"Es un regalo",        s:"Para alguien más, y quiero que impresione."}
+  ]},
+  {clave:"precio", texto:"¿Cuánto quieres invertir?", ops:[
+    {v:"bajo",  t:"Hasta $50.000",        s:"Los más accesibles, sin bajar la calidad."},
+    {v:"medio", t:"Entre $60.000 y $80.000", s:"El punto donde está casi toda la colección."},
+    {v:"alto",  t:"Los de $100.000",      s:"Las piezas especiales de la colección."}
+  ]},
+  {clave:"est", texto:"¿Qué te llama más?", ops:[
+    {v:"clasico",   t:"Algo clásico",   s:"Que combine con todo y no pase de moda."},
+    {v:"llamativo", t:"Que se note",    s:"Color, brillo o un detalle que se lleve las miradas."},
+    {v:"textura",   t:"Con textura",    s:"Tweed, charol, grabados. Que se sienta distinto."}
+  ]}
+];
+
+function rangoDe(p){ return p <= 50000 ? "bajo" : (p >= 100000 ? "alto" : "medio"); }
+
+function puntuar(resp){
+  var lista = [];
+  for (var i=0;i<BOLSOS.length;i++){
+    var b = BOLSOS[i], e = ETIQUETAS[b.r];
+    if (!e) continue;
+    var pts = 0;
+    if (resp.uso && e.uso.indexOf(resp.uso) >= 0) pts += 3;
+    if (resp.est && e.est === resp.est) pts += 2;
+    if (resp.precio && rangoDe(b.p) === resp.precio) pts += 2;
+    lista.push({b:b, pts:pts, i:i});
+  }
+  lista.sort(function(x,y){ return y.pts - x.pts || x.i - y.i; });
+  return lista;
+}
+
+var busca = document.getElementById("busca");
+var buscaCuerpo = document.getElementById("buscaCuerpo");
+var respuestas = {}, pasoActual = 0, resultados = [], cualMuestro = 0;
+
+function pintarPasos(){
+  if (!busca) return;
+  var ps = busca.querySelectorAll(".busca__paso");
+  for (var i=0;i<ps.length;i++){
+    ps[i].className = "busca__paso" + (i < pasoActual ? " hecho" : (i === pasoActual ? " activo" : ""));
+  }
+}
+
+function pintarPregunta(){
+  var q = PREGUNTAS[pasoActual];
+  var h = '<p class="busca__pregunta">' + q.texto + '</p><div class="busca__ops">';
+  for (var i=0;i<q.ops.length;i++){
+    h += '<button class="op" type="button" data-v="' + q.ops[i].v + '">'
+       +   '<b>' + q.ops[i].t + '</b><span>' + q.ops[i].s + '</span>'
+       + '</button>';
+  }
+  h += '</div>';
+  if (pasoActual > 0) h += '<div class="busca__acciones" style="margin-top:1.2rem">'
+                        + '<button class="busca__link" type="button" data-atras>Volver</button></div>';
+  buscaCuerpo.innerHTML = h;
+  pintarPasos();
+}
+
+function pintarResultado(){
+  var r = resultados[cualMuestro];
+  if (!r) return;
+  var b = r.b;
+  var quedan = resultados.length - 1 - cualMuestro;
+  var h = '<div class="busca__res">'
+    + '<div class="busca__foto">'
+    +   '<img src="assets/bolsos/' + b.s + '.jpg" alt="Bolso ' + b.n + ' de LUZE, ' + b.t.toLowerCase() + '" width="800" height="1067" loading="lazy" decoding="async">'
+    +   '<span class="busca__brillo" aria-hidden="true"></span>'
+    +   '<span class="busca__sello"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0 C53 44 56 47 100 50 C56 53 53 56 50 100 C47 56 44 53 0 50 C44 47 47 44 50 0 Z"/></svg>'
+    +     (cualMuestro === 0 ? "Tu bolso" : "Otra opción") + '</span>'
+    + '</div>'
+    + '<div>'
+    +   '<p class="sec__rotulo">' + (cualMuestro === 0 ? "Encontramos el tuyo" : "También te puede gustar") + '</p>'
+    +   '<h3 class="busca__nom">' + b.n + '</h3>'
+    +   '<p class="busca__meta">' + b.r + ' · ' + b.t + '</p>'
+    +   '<p class="busca__desc">' + b.d + '</p>'
+    +   '<p class="busca__precio">' + pesos(b.p) + '</p>'
+    +   '<div class="busca__acciones">'
+    +     '<a class="btn" href="' + waDe(b) + '" target="_blank" rel="noopener">Pídelo por WhatsApp</a>'
+    +     (quedan > 0 ? '<button class="busca__link" type="button" data-otro>Ver otra opción</button>' : '')
+    +     '<button class="busca__link" type="button" data-reiniciar>Empezar de nuevo</button>'
+    +   '</div>'
+    + '</div></div>';
+  buscaCuerpo.innerHTML = h;
+  var ps = busca.querySelectorAll(".busca__paso");
+  for (var i=0;i<ps.length;i++) ps[i].className = "busca__paso hecho";
+}
+
+if (busca && buscaCuerpo){
+  pintarPregunta();
+  buscaCuerpo.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target : null;
+    if (!t) return;
+    var op = t.closest(".op");
+    if (op){
+      respuestas[PREGUNTAS[pasoActual].clave] = op.getAttribute("data-v");
+      pasoActual++;
+      if (pasoActual < PREGUNTAS.length){ pintarPregunta(); }
+      else { resultados = puntuar(respuestas); cualMuestro = 0; pintarResultado(); }
+      return;
+    }
+    if (t.closest("[data-atras]")){ pasoActual = Math.max(0, pasoActual - 1); pintarPregunta(); return; }
+    if (t.closest("[data-otro]")){ cualMuestro++; pintarResultado(); return; }
+    if (t.closest("[data-reiniciar]")){
+      respuestas = {}; pasoActual = 0; cualMuestro = 0; pintarPregunta(); return;
+    }
+  });
+}
+
+/* ============================================================
+   7. LA PASARELA DE LAS SEIS
+   Los seis de mayor valor de la coleccion. En pantalla grande la tira
+   corre de lado con el scroll; en tactil es un carrusel que se desliza.
+   ============================================================ */
+var pasarela = document.getElementById("pasarela");
+var pasVia   = document.getElementById("pasarelaVia");
+var pasCont  = document.getElementById("pasarelaPiezas");
+
+/* $100.000 y $80.000, ordenados alternando claro y oscuro a proposito */
+var TEMPORADA = ["LZ-11","LZ-01","LZ-06","LZ-12","LZ-02","LZ-13"];
+
+if (pasarela && pasCont){
+  var ph = "";
+  for (var tp=0; tp<TEMPORADA.length; tp++){
+    var pi = indiceDe(TEMPORADA[tp]);
+    if (pi < 0) continue;                       /* si cambia el catalogo, no revienta */
+    var pb = BOLSOS[pi];
+    ph += '<button class="pieza" type="button" data-i="' + pi + '" '
+        +        'aria-label="Ver la ficha de ' + pb.n + ', ' + pb.t + ', ' + pesos(pb.p) + '">'
+        +   '<span class="pieza__foto">'
+        +     '<img src="assets/bolsos/' + pb.s + '.jpg" alt="Bolso ' + pb.n + ' de LUZE, ' + pb.t.toLowerCase() + '" '
+        +          'width="800" height="1067" loading="lazy" decoding="async">'
+        +     '<span class="pieza__velo" aria-hidden="true"></span>'
+        +     '<span class="pieza__pie">'
+        +       '<span class="pieza__ref">' + pb.r + '</span>'
+        +       '<span class="pieza__nombre">' + pb.n + '</span>'
+        +       '<span class="pieza__tipo">' + pb.t + '</span>'
+        +       '<span class="pieza__precio">' + pesos(pb.p) + '</span>'
+        +     '</span>'
+        +   '</span>'
+        + '</button>';
+  }
+  pasCont.innerHTML = ph;
+  pasCont.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest(".pieza") : null;
+    if (t) abrirFicha(parseInt(t.getAttribute("data-i"), 10));
+  });
+}
+
+/* Deben coincidir CARACTER POR CARACTER con el @media del CSS de arriba. */
+var PAS_GATES = ["(max-width:860px)","(pointer:coarse)","(prefers-reduced-motion:reduce)"];
+function pasarelaFija(){
+  for (var i=0;i<PAS_GATES.length;i++){ if (matchMedia(PAS_GATES[i]).matches) return false; }
+  return true;
+}
+
+var pasSobra = 0, pasRaf = null;
+
+function medirPasarela(){
+  if (!pasarela || !pasVia) return;
+  if (!pasarelaFija()){
+    /* modo carrusel: el CSS manda, aqui no se toca nada */
+    pasarela.style.height = "";
+    pasVia.style.transform = "";
+    pasSobra = 0;
+    return;
+  }
+  pasSobra = Math.max(0, pasVia.offsetWidth - window.innerWidth);
+  /* la seccion mide exactamente lo que necesita para recorrer el ancho que
+     sobra, ni un pixel mas: asi no queda scroll muerto al final */
+  /* el 132 en vez del 112 paga las dos pausas de pintarPasarela */
+  var alto = 100 + (pasSobra / window.innerHeight) * 132;
+  pasarela.style.height = Math.max(160, Math.min(420, Math.round(alto))) + "vh";
+  pintarPasarela();
+}
+
+function pintarPasarela(){
+  if (!pasarela || !pasVia || !pasSobra) return;
+  var recorrido = pasarela.offsetHeight - window.innerHeight;
+  if (recorrido <= 0) return;
+  var crudo = clamp(-pasarela.getBoundingClientRect().top / recorrido, 0, 1);
+  /* Dos pausas. La de arriba deja leer el titulo antes de que se lo lleve
+     la tira; sin ella se empieza a cortar al primer empujon de rueda. La de
+     abajo deja la ultima pieza quieta un momento en vez de soltarla justo
+     en el borde de la seccion. */
+  var pr = clamp((crudo - 0.14) / (1 - 0.14 - 0.06), 0, 1);
+  pasVia.style.transform = "translate3d(" + (-pr * pasSobra).toFixed(1) + "px,0,0)";
+}
+
+function pedirPasarela(){
+  if (pasRaf !== null) return;
+  pasRaf = requestAnimationFrame(function(){ pasRaf = null; pintarPasarela(); });
+}
+
+if (pasarela){
+  window.addEventListener("scroll", pedirPasarela, { passive:true });
+  window.addEventListener("resize", medirPasarela);
+  for (var pg=0; pg<PAS_GATES.length; pg++){
+    var pmq = matchMedia(PAS_GATES[pg]);
+    if (pmq.addEventListener) pmq.addEventListener("change", medirPasarela);
+    else if (pmq.addListener) pmq.addListener(medirPasarela);
+  }
+  medirPasarela();
+  /* las fuentes cambian el ancho del titulo, y las fotos el de la tira:
+     hay que volver a medir cuando aterrizan */
+  window.addEventListener("load", medirPasarela);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(medirPasarela);
+}
+
+/* ============================================================
+   8. MOVIMIENTO REDUCIDO, EN LOS DOS SENTIDOS
+   ============================================================ */
+function fijarFinales(){
+  for (var i=0;i<rastros.length;i++){ rastros[i].__d = 1; rastros[i].style.setProperty("--dibujo", 1); }
+  var revs = document.querySelectorAll(".rev,.rejilla,.confia,.pasos");
+  for (var r=0;r<revs.length;r++){ revs[r].classList.add("in","hecho"); }
+}
+function soltarFijados(){
+  for (var i=0;i<rastros.length;i++){ rastros[i].__d = undefined; }
+  pintarRastros();
+}
+var mqRM = matchMedia("(prefers-reduced-motion: reduce)");
+function alCambiarMovimiento(e){ if (e.matches) fijarFinales(); else aplicarModo(); }
+if (mqRM.addEventListener) mqRM.addEventListener("change", alCambiarMovimiento);
+else if (mqRM.addListener) mqRM.addListener(alCambiarMovimiento);
+
+document.addEventListener("visibilitychange", function(){
+  document.body.classList.toggle("pausa", document.hidden);
+});
+
+/* ============================================================
+   9. ARRANQUE
+   ============================================================ */
+if (mqRM.matches) fijarFinales();
+aplicarModo();
+requestAnimationFrame(rampaCarga);
+
+})();
+</script>
+</body>
+</html>

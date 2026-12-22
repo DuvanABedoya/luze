@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Envíos, cambios y garantía · LUZE</title>
+<meta name="description" content="Tiempos de entrega, costos de envío, derecho de retracto, cambios y garantía de LUZE. Bolsos de mujer en Cali, con envíos a toda Colombia.">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23141210'/%3E%3Cpath fill='%23B08D57' d='M50 10 C52.2 43 54.5 45.3 87 47.5 C54.5 49.7 52.2 52 50 85 C47.8 52 45.5 49.7 13 47.5 C45.5 45.3 47.8 43 50 10 Z'/%3E%3C/svg%3E">
+
+<!-- Misma regla que index.html: al publicar se reemplaza duvanabedoya.github.io/luze.
+     El comando de LEEME-PUBLICAR.md ya recorre los dos archivos. -->
+<link rel="canonical" href="https://duvanabedoya.github.io/luze/politicas.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LUZE">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Envíos, cambios y garantía · LUZE">
+<meta property="og:description" content="Tiempos de entrega, costos de envío, derecho de retracto, cambios y garantía de LUZE.">
+<meta property="og:url" content="https://duvanabedoya.github.io/luze/politicas.html">
+<meta property="og:image" content="https://duvanabedoya.github.io/luze/assets/hero-ending.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   LUZE · politicas
+   Los mismos tokens del sitio, pero con la proporcion de marca
+   derecha: crema manda, tinta habla, oro acentua. Texto largo
+   sobre crema se lee sin cansar; sobre tinta, no.
+   ============================================================ */
+:root{
+  --crema:#F3EDE4;
+  --panel:#FBF7F1;
+  --tinta:#1C1A18;
+  --tinta-suave:#5F564C;      /* 4,91:1 sobre crema */
+  --oro:#B08D57;
+  --oro-texto:#7D5F30;        /* 5,08:1 sobre crema: aqui SI es texto */
+  --oro-hover:#4A3618;
+  --linea:rgba(28,26,24,.14);
+  --canvas:#141210;           /* solo la barra de arriba y el pie */
+  --canvas-texto:#F6F1E9;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:"Montserrat","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"DM Mono","SFMono-Regular",Consolas,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);
+  font-family:var(--body);font-size:16px;line-height:1.68;
+  -webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+a{color:var(--oro-texto);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--oro-hover)}
+:focus-visible{outline:2px solid var(--oro-texto);outline-offset:3px;border-radius:2px}
+
+.saltar{position:absolute;left:-9999px;top:0;z-index:100;
+  background:var(--canvas);color:var(--canvas-texto);padding:.75rem 1.25rem;font-size:.9rem}
+.saltar:focus{left:.5rem;top:.5rem}
+
+/* ---------- barra ---------- */
+.nav{position:sticky;top:0;z-index:40;background:var(--canvas);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.95rem clamp(1rem,4vw,3rem)}
+.nav__logo{display:block;width:clamp(76px,7vw,100px);height:auto}
+.nav__logo path{fill:var(--canvas-texto)}
+.nav__links{display:flex;align-items:center;gap:clamp(.9rem,2vw,1.9rem);
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.nav__links a{color:rgba(246,241,233,.72);text-decoration:none;transition:color .3s var(--ease)}
+.nav__links a:hover{color:var(--oro)}
+.nav__cta{color:var(--oro) !important}
+@media (max-width:620px){ .nav__links .ocultable{display:none} }
+
+/* ---------- cuerpo ---------- */
+.caja{max-width:820px;margin:0 auto;padding:0 clamp(1.25rem,6vw,3rem)}
+.tapa{padding:clamp(3.4rem,8vw,6rem) 0 0}
+.rotulo{font-family:var(--mono);font-size:.72rem;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--oro-texto);margin:0 0 .9rem}
+h1{font-family:var(--display);font-weight:400;margin:0;
+  font-size:clamp(2rem,5.4vw,3.2rem);line-height:1.08}
+.entrada{color:var(--tinta-suave);max-width:60ch;margin:1.4rem 0 0;font-size:1.04rem}
+.fecha{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  color:var(--tinta-suave);margin:1.6rem 0 0;text-transform:uppercase}
+
+/* el indice existe porque nadie lee esto de arriba a abajo: viene por UNA cosa */
+.indice{margin:clamp(2.4rem,5vw,3.4rem) 0 0;padding:1.5rem 1.6rem;
+  background:var(--panel);border:1px solid var(--linea)}
+.indice h2{font-family:var(--mono);font-size:.7rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--oro-texto);margin:0 0 .9rem;font-weight:400;
+  border:0;padding:0}
+.indice ol{margin:0;padding-left:1.3rem;display:grid;gap:.45rem}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+
+section{padding:clamp(2.8rem,6vw,4.4rem) 0 0}
+section h2{font-family:var(--display);font-weight:400;
+  font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.2;margin:0;
+  padding-top:1.6rem;border-top:1px solid var(--linea)}
+h3{font-family:var(--body);font-weight:600;font-size:.98rem;
+  letter-spacing:.02em;margin:2rem 0 .3rem}
+p{margin:.9rem 0 0;max-width:66ch}
+ul{margin:.7rem 0 0;padding-left:1.15rem;max-width:66ch}
+li{margin:.45rem 0}
+strong{font-weight:600}
+
+/* los cinco pasos de compra */
+.pasos{list-style:none;counter-reset:paso;margin:1.6rem 0 0;padding:0;display:grid;gap:1.2rem}
+.pasos li{counter-increment:paso;position:relative;padding-left:3.2rem;margin:0}
+.pasos li::before{content:counter(paso,decimal-leading-zero);
+  position:absolute;left:0;top:.15rem;font-family:var(--mono);font-size:.76rem;
+  letter-spacing:.08em;color:var(--oro-texto);border:1px solid var(--linea);
+  width:2.2rem;height:2.2rem;display:flex;align-items:center;justify-content:center;
+  border-radius:999px}
+.pasos b{display:block;font-family:var(--display);font-weight:400;font-size:1.16rem;
+  letter-spacing:.02em}
+.pasos span{display:block;color:var(--tinta-suave);margin-top:.15rem}
+
+/* la tabla de tiempos es el dato que mas se consulta de toda la pagina */
+.tiempos{width:100%;border-collapse:collapse;margin:1.5rem 0 0;font-size:.96rem}
+.tiempos th,.tiempos td{text-align:left;padding:.85rem .8rem;
+  border-bottom:1px solid var(--linea);vertical-align:top}
+.tiempos th{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--oro-texto);font-weight:400}
+@media (max-width:560px){
+  .tiempos,.tiempos tbody,.tiempos tr,.tiempos td{display:block;width:100%}
+  .tiempos thead{position:absolute;left:-9999px}
+  .tiempos tr{border-bottom:1px solid var(--linea);padding:.8rem 0}
+  .tiempos td{border:0;padding:.1rem 0}
+  .tiempos td:first-child{font-weight:600}
+  .tiempos td:last-child{color:var(--tinta-suave)}
+}
+
+.aviso{margin:1.7rem 0 0;padding:1.2rem 1.4rem;background:var(--panel);
+  border-left:3px solid var(--oro);max-width:66ch}
+.aviso p{margin:0}
+.aviso p + p{margin-top:.7rem}
+
+.firma{margin:clamp(3rem,6vw,4.4rem) 0 0;padding:1.9rem 0 0;border-top:1px solid var(--linea)}
+.firma__txt{font-family:var(--display);font-size:clamp(1.12rem,2.6vw,1.38rem);
+  line-height:1.5;max-width:52ch;margin:.5rem 0 0}
+.legal{margin:2.4rem 0 0;color:var(--tinta-suave);font-size:.86rem;max-width:66ch}
+
+.volver{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  margin:clamp(3rem,6vw,4rem) 0 0;
+  font-family:var(--body);font-size:.84rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;text-decoration:none;padding:1rem 1.9rem;
+  background:var(--oro);color:#14110D;border-radius:2px;
+  transition:background .35s var(--ease),transform .35s var(--ease)}
+.volver:hover{background:var(--oro-texto);color:#FFF;transform:translateY(-2px)}
+@media (pointer:coarse){ .volver{min-height:44px} }
+
+/* ---------- pie ---------- */
+.pie{background:var(--canvas);color:var(--canvas-texto);
+  margin-top:clamp(4rem,8vw,6.5rem);padding:clamp(2.6rem,5vw,3.8rem) 0}
+.pie__in{max-width:820px;margin:0 auto;padding:0 clamp(1.25rem,6vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.8rem;justify-content:space-between;align-items:flex-start}
+.pie__logo{width:96px;height:auto}
+.pie__logo path{fill:var(--canvas-texto)}
+.pie__tag{color:rgba(246,241,233,.70);margin:.9rem 0 0;font-size:.92rem}
+.pie__lista{display:grid;gap:.55rem;font-size:.9rem}
+.pie__lista a{color:rgba(246,241,233,.70);text-decoration:none}
+.pie__lista a:hover{color:var(--oro)}
+.pie__lista span{color:rgba(246,241,233,.56)}
+.pie__fina{max-width:820px;margin:2.4rem auto 0;padding:0 clamp(1.25rem,6vw,3rem);
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(246,241,233,.56)}
+</style>
+</head>
+<body>
+
+<a class="saltar" href="#main">Saltar al contenido</a>
+
+<nav class="nav">
+  <a href="index.html" aria-label="LUZE, inicio">
+    <svg class="nav__logo" viewBox="0 0 344 100" role="img" aria-label="LUZE">
+      <g fill-rule="evenodd">
+        <path transform="translate(-1.5,0)" d="M1.5 0 H29.5 V4 H23 V94 H57 V87 H62 V100 H8 V4 H1.5 Z"/>
+        <path transform="translate(85,0)" d="M1.5 0 H29.5 V4 H23 V62 C23 84 29 94.5 40 94.5 C51 94.5 62 84 62 64 V4 H53.5 V0 H76 V4 H67.5 V64 C67.5 90 56 100 39.5 100 C22 100 8 88 8 62 V4 H1.5 Z"/>
+        <path transform="translate(187,0)" d="M0 0 H66 V6 L17 94 H61 V87 H66 V100 H0 V94 L49 6 H5 V13 H0 Z"/>
+        <path transform="translate(277.5,0)" d="M1.5 0 H62 V13 H57 V6 H23 V45 H47 V39 H52 V56 H47 V50 H23 V94 H61 V87 H66 V100 H1.5 V94 H8 V6 H1.5 Z"/>
+      </g>
+    </svg>
+  </a>
+  <div class="nav__links">
+    <a href="index.html#coleccion">Colección</a>
+    <a class="ocultable" href="index.html#preguntas">Preguntas</a>
+    <a class="nav__cta" href="https://wa.me/573007389115?text=Hola%2C%20le%C3%AD%20las%20pol%C3%ADticas%20y%20tengo%20una%20pregunta" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+<div class="caja">
+
+  <div class="tapa">
+    <p class="rotulo">Políticas</p>
+    <h1>Envíos, cambios y garantía.</h1>
+    <p class="entrada">Todo lo que pasa después de que nos escribes, por escrito y sin letra menuda. Si algo aquí no te queda claro, pregúntanos por WhatsApp antes de pagar: preferimos explicarlo dos veces a que te quedes con la duda.</p>
+    <p class="fecha">Actualizado el 7 de septiembre de 2026</p>
+  </div>
+
+  <nav class="indice" aria-label="Contenido de esta página">
+    <h2>En esta página</h2>
+    <ol>
+      <li><a href="#comprar">Cómo comprar</a></li>
+      <li><a href="#tiempos">Cuánto demora en llegarte</a></li>
+      <li><a href="#costos">Cuánto cuesta el envío</a></li>
+      <li><a href="#cambios">Cambios y devoluciones</a></li>
+      <li><a href="#garantia">Garantía</a></li>
+    </ol>
+  </nav>
+
+  <section id="comprar">
+    <h2>Cómo comprar</h2>
+    <p>No hay carrito ni pasarela de pago. Se compra hablando con nosotros, y ese es el punto: sabes con quién estás tratando desde el primer mensaje.</p>
+    <ol class="pasos">
+      <li><b>Escríbenos</b><span>Mándanos por WhatsApp la referencia del bolso que te gustó (por ejemplo, LZ-08). Te atendemos nosotros mismos: no hay bots ni call center de por medio.</span></li>
+      <li><b>Confirmamos disponibilidad</b><span>Traemos pocas unidades de cada modelo, así que verificamos que el tuyo siga disponible y te lo apartamos mientras decides.</span></li>
+      <li><b>Realizas el pago</b><span>Te enviamos los datos para que pagues por el medio que más te convenga: Bre-B, Nequi, Daviplata, transferencia a Bancolombia o efectivo. Tu pedido queda separado apenas confirmamos el pago.</span></li>
+      <li><b>Alistamos tu pedido</b><span>Revisamos el bolso una última vez —costuras, herrajes y cierres— y lo empacamos con cuidado para que llegue impecable.</span></li>
+      <li><b>Lo despachamos</b><span>Te compartimos el número de guía para que puedas rastrear tu pedido hasta que llegue a tus manos.</span></li>
+    </ol>
+  </section>
+
+  <section id="tiempos">
+    <h2>Cuánto demora en llegarte</h2>
+    <table class="tiempos">
+      <thead>
+        <tr><th scope="col">A dónde va</th><th scope="col">Cuánto demora</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cali</td>
+          <td>El <strong>mismo día</strong>, si nos escribes antes de las 12:00&nbsp;m. Después del mediodía, al día siguiente.</td>
+        </tr>
+        <tr>
+          <td>Ciudades principales</td>
+          <td>De 2 a 4 días hábiles.</td>
+        </tr>
+        <tr>
+          <td>Municipios, corregimientos y zonas rurales</td>
+          <td>De 5 a 8 días hábiles.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="aviso">
+      <p>Fuera de Cali, el despacho se hace <strong>dentro de los 2 días hábiles siguientes</strong> a la confirmación de tu pago. A partir de ahí corren los tiempos de la tabla.</p>
+      <p>Los tiempos de entrega dependen de la transportadora y pueden variar por novedades ajenas a LUZE. Cuando eso pase, te avisamos nosotros: no vas a tener que preguntarnos qué pasó.</p>
+    </div>
+  </section>
+
+  <section id="costos">
+    <h2>Cuánto cuesta el envío</h2>
+
+    <h3>Si estás en Cali</h3>
+    <p>Hacemos domicilio. El valor depende de la zona en la que estés, así que te lo confirmamos antes de que pagues.</p>
+
+    <h3>Si estás en otra ciudad</h3>
+    <p>Al valor del bolso se le suma el costo del envío según tu ciudad y la transportadora. <strong>Te confirmamos el valor exacto antes de que pagues, siempre.</strong> No cobramos nada que no hayas visto antes.</p>
+
+    <h3>Con qué transportadora</h3>
+    <p>Elegimos en cada caso la opción que llegue más rápido y al menor costo posible para ti, según tu ciudad. Te decimos cuál es y te pasamos el número de guía al despachar.</p>
+
+    <h3>Lo que hay que tener en cuenta</h3>
+    <ul>
+      <li>Los costos de envío son aproximados y pueden variar según el tamaño, peso y volumen del paquete.</li>
+      <li>También varían según el destino: ciudad principal, municipio, corregimiento o vereda.</li>
+      <li>Si tu zona tiene recargo por difícil acceso, te lo informamos antes de confirmar el pedido.</li>
+      <li>Pregunta siempre el valor estimado del envío al momento de tu compra.</li>
+    </ul>
+
+    <h3>Te recomendamos</h3>
+    <ul>
+      <li>Verificar que la dirección y el número de contacto estén completos y correctos.</li>
+      <li>Revisar el estado del paquete al recibirlo, antes de firmar la guía.</li>
+      <li>Guardar el número de guía hasta que tu pedido llegue.</li>
+    </ul>
+  </section>
+
+  <section id="cambios">
+    <h2>Cambios y devoluciones</h2>
+
+    <h3>Derecho de retracto</h3>
+    <p>Como nuestras ventas se hacen a distancia (WhatsApp y redes sociales), tienes derecho a retractarte de tu compra dentro de los <strong>5 días hábiles siguientes a la entrega</strong>, sin necesidad de justificar tu decisión.</p>
+    <p>Para ejercerlo, el bolso debe devolverse en el mismo estado en que lo recibiste. Te reintegramos el valor pagado; los costos de transporte de la devolución corren por tu cuenta, conforme al Estatuto del Consumidor.</p>
+
+    <h3>Condiciones generales</h3>
+    <ul>
+      <li>El bolso debe estar completamente nuevo, sin señales de uso, con sus etiquetas y en su empaque original.</li>
+      <li>Debe conservar todos sus accesorios: correas, cadenas, dijes y bolsas protectoras.</li>
+      <li>La solicitud debe hacerse dentro de los primeros 5 días hábiles después de recibir el pedido.</li>
+    </ul>
+
+    <h3>Si quieres cambiarlo por otro</h3>
+    <ul>
+      <li>Los cambios están sujetos a la disponibilidad del modelo o color que elijas.</li>
+      <li>El costo del envío lo asume el cliente, y el paquete debe llegarnos con flete pagado.</li>
+      <li>Es indispensable que el bolso llegue en perfecto estado para que aprobemos el cambio.</li>
+      <li>Si el bolso nuevo tiene un valor mayor, pagas la diferencia; si es menor, te queda a favor para una próxima compra.</li>
+    </ul>
+
+    <h3>Si te llegó el bolso equivocado o con defecto</h3>
+    <p>Aquí la culpa es nuestra y así lo tratamos:</p>
+    <ul>
+      <li>Escríbenos dentro de las 48 horas siguientes a la entrega, con fotos o video del bolso y del empaque.</li>
+      <li><strong>LUZE asume el costo total del envío de ida y vuelta.</strong></li>
+      <li>Te enviamos el bolso correcto o, si no hay disponibilidad, te devolvemos el 100% de tu dinero.</li>
+    </ul>
+  </section>
+
+  <section id="garantia">
+    <h2>Garantía</h2>
+
+    <h3>De cuánto es</h3>
+    <p>Si tu bolso presenta un defecto después de haberlo usado, cuentas con <strong>30 días calendario</strong> desde la fecha de recepción para notificarnos la novedad.</p>
+
+    <h3>Cómo se hace efectiva</h3>
+    <ul>
+      <li>Escríbenos por WhatsApp con fotos o video donde se vea claramente el defecto.</li>
+      <li>El bolso debe entregarse limpio y en condiciones adecuadas para su revisión.</li>
+    </ul>
+
+    <h3>En qué casos no aplica</h3>
+    <ul>
+      <li>Desgaste normal por uso.</li>
+      <li>Daños por mal uso, golpes, humedad, rayones o manipulación indebida.</li>
+      <li>Exposición prolongada al sol, químicos, perfumes o productos de limpieza.</li>
+      <li>Alteraciones o reparaciones realizadas por terceros.</li>
+      <li>Sobrecarga del bolso más allá de su capacidad razonable.</li>
+    </ul>
+
+    <h3>Cómo es la revisión</h3>
+    <ul>
+      <li>Una vez recibido el bolso, LUZE evalúa la causa del defecto.</li>
+      <li>El tiempo de respuesta para la verificación y resolución es de máximo 15 días hábiles.</li>
+    </ul>
+
+    <h3>Qué te ofrecemos según el caso</h3>
+    <ul>
+      <li>Reparación del bolso sin costo adicional.</li>
+      <li>Cambio por un producto igual o de similares características, sujeto a disponibilidad.</li>
+      <li>Nota crédito por el valor del bolso, si no es posible repararlo ni reemplazarlo.</li>
+    </ul>
+  </section>
+
+  <div class="firma">
+    <p class="rotulo">Nuestro compromiso</p>
+    <p class="firma__txt">Somos dos hermanos detrás de esta marca y respondemos personalmente por cada bolso que sale de nuestras manos. Si algo no salió bien, escríbenos: lo resolvemos.</p>
+    <p class="legal">Estas políticas se rigen por la Ley 1480 de 2011 (Estatuto del Consumidor) y no limitan los derechos que la ley te reconoce como comprador. LUZE · Cali, Valle del Cauca · WhatsApp <a href="https://wa.me/573007389115" target="_blank" rel="noopener">+57 300 738 9115</a> · Instagram <a href="https://instagram.com/luze.store_col" target="_blank" rel="noopener">@luze.store_col</a>.</p>
+  </div>
+
+  <a class="volver" href="index.html#coleccion">Ver la colección</a>
+
+</div>
+</main>
+
+<footer class="pie">
+  <div class="pie__in">
+    <div>
+      <svg class="pie__logo" viewBox="0 0 344 100" role="img" aria-label="LUZE">
+        <g fill-rule="evenodd">
+          <path transform="translate(-1.5,0)" d="M1.5 0 H29.5 V4 H23 V94 H57 V87 H62 V100 H8 V4 H1.5 Z"/>
+          <path transform="translate(85,0)" d="M1.5 0 H29.5 V4 H23 V62 C23 84 29 94.5 40 94.5 C51 94.5 62 84 62 64 V4 H53.5 V0 H76 V4 H67.5 V64 C67.5 90 56 100 39.5 100 C22 100 8 88 8 62 V4 H1.5 Z"/>
+          <path transform="translate(187,0)" d="M0 0 H66 V6 L17 94 H61 V87 H66 V100 H0 V94 L49 6 H5 V13 H0 Z"/>
+          <path transform="translate(277.5,0)" d="M1.5 0 H62 V13 H57 V6 H23 V45 H47 V39 H52 V56 H47 V50 H23 V94 H61 V87 H66 V100 H1.5 V94 H8 V6 H1.5 Z"/>
+        </g>
+      </svg>
+      <p class="pie__tag">Bolsos para mujeres con luz propia.</p>
+    </div>
+    <div class="pie__lista">
+      <a href="https://wa.me/573007389115?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20LUZE" target="_blank" rel="noopener">WhatsApp 300 738 9115</a>
+      <a href="https://instagram.com/luze.store_col" target="_blank" rel="noopener">Instagram @luze.store_col</a>
+      <a href="index.html#coleccion">La colección</a>
+      <span>Cali, Colombia</span>
+    </div>
+  </div>
+  <p class="pie__fina">LUZE · Bolsos de mujer · Cali, Colombia</p>
+</footer>
+
+</body>
+</html>
